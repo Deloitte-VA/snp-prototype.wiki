@@ -1,0 +1,14 @@
+## Installation guide OSX
+### XCode Development tools
+Install XCode development tools with the command `xcode-select --install`.  This includes Ruby and Python.  This command is idempotent, so you can run it multiple times to the same effect.
+### Homebrew
+The easiest way to install Docker (as well as the majority of development tools on OSX) is to use a package manager.  Install [HomeBrew](http://brew.sh/) using the ruby command at the bottom of the screen.
+### Git
+To access the code in this repository, make sure to install Git.  For a simple package install, you must first install Homebrew, then run the installation command `brew install git`
+### VirtualBox
+Download and run the installer from [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
+### Docker
+Docker is used for Linux Container Management and Boot2docker is used for managing a tiny linux container in VirtualBox. This allows you to spool up a preconfigured machine with a simple command.  Docker requires Virtualbox to be installed.  For a simple package install, you must first install Homebrew, then run the installation command `brew install docker boot2docker`.  For detailed installation instructions, go to the [Docker Installation pages](https://docs.docker.com/installation/).
+### MongoDB
+You will need the mongo shell client tools to connect to the MongoDB instance. For a simple package install, you must install Homebrew first, then run the installation command `brew install mongodb`
+
