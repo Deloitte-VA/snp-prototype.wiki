@@ -1,4 +1,3 @@
-## Debian Linux
 ### Git
 To access the code in this repository, make sure to install Git.  For simple package install, run the installation command `sudo apt-get install git`
 ### Docker
