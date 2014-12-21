@@ -1,0 +1,16 @@
+## Start Boot2Docker
+Not required for Linux.  In Windows and OSX, you must start up the lightweight Linux virtual machine.  In Windows, open MSYS-git, also known as Git shell.  In OSX, open a terminal.
+
+Type in the following:
+* `boot2docker init` - it will create a lightweight linux virtual machine in VirtualBox
+* `boot2docker up` - this will start the virtual machine
+
+In windows, follow this up with the following command
+* `boot2docker ssh` - this will allow you to ssh into the virtual machine so that you can execute docker commands
+
+## Starting the Linux Container
+To start the linux container for the MongoDB instance, run the following command
+`docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb`
+
+#Stopping the Linux Container
+To stop the Linux container, just run the following command `docker kill snp-mongodb`.
