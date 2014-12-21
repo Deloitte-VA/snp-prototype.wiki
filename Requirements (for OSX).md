@@ -1,4 +1,3 @@
-## Installation guide OSX
 ### XCode Development tools
 Install XCode development tools with the command `xcode-select --install`.  This includes Ruby and Python.  This command is idempotent, so you can run it multiple times to the same effect.
 ### Homebrew
