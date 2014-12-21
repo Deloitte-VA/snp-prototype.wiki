@@ -1,4 +1,3 @@
-## Windows
 ### Git and MSYS-Git (a.k.a. Git Shell)
 Install using the [Microsoft Installer (MSI)](http://git-scm.com/download/win)
 ### VirtualBox
