@@ -6,4 +6,4 @@ There are a number of prerequisites for testing the prototype, which slightly di
 * [Requirements for Redhat](Requirements (for Redhat Linux))
 * [Requirements for Windows](Requirements (for Windows))
 
-First, [start your MongoDB instance](Starting the MongoDB Instance).  Once this is running, you can test your data and queries.  To test the data, go to the article [Testing the Data].
+First, [start your MongoDB instance](Starting the MongoDB Instance).  Once this is running, you can test your data and queries.  To test the data, go to the article [Testing the Data](Testing the Data).
