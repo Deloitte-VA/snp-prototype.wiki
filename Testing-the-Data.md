@@ -7,10 +7,14 @@ Finally, you can run some simple queries to verify that the data exists and run 
 Some checks you can run are the following:
 
 * Check the collections
-```show collections;```
+```
+show collections;
+```
 
 * show a single Encounter record
-```db.encounters.findOne();```
+```
+db.encounters.findOne();
+```
 
 * Query to find "How many patients had a systolic blood pressure (Name) with a value greater than 140mmHg (Value)?"
 ```
