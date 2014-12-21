@@ -1,4 +1,3 @@
-## Redhat Linux
 ### Git
 To access the code in this repository, make sure to install Git.  For simple package install, run the installation command `sudo yum install git`
 ### Docker
