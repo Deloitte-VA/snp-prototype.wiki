@@ -1,6 +1,6 @@
 First, make sure that your mongoDB is up and running.
 
-Next, connect with the MongoDB client using the command `mongo <ip_address>` (you can find the IP address from [Managing the MongoDB Instance](Managing-the-MongoDB-Instance)).  A shortcut on OSX is to run `mongo $(boot2docker ip)`.
+Next, connect with the MongoDB client using the command `mongo <ip_address>` (you can find the IP address from [Managing the MongoDB Instance](Managing-the-MongoDB-Instance)).  A shortcut on OSX is to run `mongo $(boot2docker ip)`
 
 Finally, you can run some simple queries to verify that the data exists and run some queries.  
 
