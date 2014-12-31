@@ -14,8 +14,24 @@ For example, the standard way that is used to build the current image is the fol
 docker build -t jlgrock/snp-prototype-mongodb .
 ```
 ## Deleting an Image
+To delete an image, you should use the command:
+```
+docker rmi <DockerHub Username>/<Image Name>
+```
+
+For example, if you wanted to delete the current image of the snp-prototype-mongodb, it would be the following:
+```
+docker rmi jlgrock/snp-prototype-mongodb
+```
 
 ## Publishing the Image
+To push an image, you must follow the format:
+```
+docker push <DockerHub Username>/<Image Name>
+```
+_Please note, that you must have this user and password created at [Docker Hub](hub.docker.com)._
+
+The example that is used to push the current image is the following:
 ```
 docker push jlgrock/snp-prototype-mongodb
 ```
