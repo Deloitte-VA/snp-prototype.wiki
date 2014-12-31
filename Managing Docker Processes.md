@@ -44,4 +44,4 @@ By default, Docker will leave a process around for inspection.  You are required
 docker rm <Process Name>
 ```
 
-You can find the Process Names by looking at [all of the processes](Managing-Docker-Processes#Checking-the-State-of-Current-Processes)
+You can find the Process Names by looking at [all of the processes](Managing-Docker-Processes#user-content-checking-the-state-of-current-processes)
