@@ -86,7 +86,8 @@ for (int i = 0; i < myRightArmEncounters.length; i++) {
 			{
 				"observations.name": {$in: [5695930304, 5695930310]}, 
 				"observations.name_type": 1, 
-				patient_id: myRightArmEncounters[i].patient_id
+				patient_id: myRightArmEncounters[i].patient_id,
+				date: myRightArmEncounters[i].date
 			}, 
 			{ $or: [
 					{"observations.value": { $gt: maxObservationValue+10}}, 
