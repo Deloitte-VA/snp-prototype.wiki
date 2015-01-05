@@ -21,7 +21,7 @@
     _This will both exit the mongo shell, as well as delete the container that was executing the mongo queries._
 9. Run `docker kill snp-mongodb` 
 
-    _This will stop the mongo server._
+    _This will stop the mongo server container._
 10. Run `docker rm snp-mongodb`
 
     _This will help to cleanup and avoid issues starting another container with the same name going forward._
