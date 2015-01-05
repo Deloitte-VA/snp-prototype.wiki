@@ -10,9 +10,18 @@ On OSX, run the command `mongo $(boot2docker ip)`
 Run the command `mongo <ip_address>` (Substituting `<ip_address>` with the actual ip address - e.g. `mongo 1.2.3.4`). As mentioned in [Managing the MongoDB Instance](Managing-the-MongoDB-Instance)), you can determine the IP address by typing `boot2docker ip` in the Git Bash.
 
 # Without MongoDB Installed Locally
-Running without MongoDB installed is just as easy with Docker containers.  Just run the following command and it will create another container, give you access to it, and remove the container when you are done with it.  Please note that if you want to save data locally, you will need to install MongoDB locally.
+Running without MongoDB installed is just as easy with Docker containers.  Just run the following command and it will create another container, give you access to it, and remove the container when you are done with it.
 
-Just run the command (this should be run as `sudo` for Linux and in Git Bash for Windows):
+## On OSX and Linux
+Just run the command (this should be run as `sudo` for Linux):
+```
+docker run -it --link some-mongo:mongo --rm mongo sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT/test"'
+```
+
+## On Windows
+In the Git Bash, connect to your virtual machine using the command `boot2docker ssh`.
+
+Then you can run the command:
 ```
 docker run -it --link some-mongo:mongo --rm mongo sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT/test"'
 ```
