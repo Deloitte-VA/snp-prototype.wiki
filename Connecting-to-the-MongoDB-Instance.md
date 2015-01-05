@@ -15,7 +15,7 @@ Running without MongoDB installed is just as easy with Docker containers.  Just 
 ## On OSX and Linux
 Just run the command (this should be run as `sudo` for Linux):
 ```
-docker run -it --link some-mongo:mongo --rm mongo sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT/test"'
+docker run -it --link snp-mongodb:mongo --rm mongo sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT/test"'
 ```
 
 ## On Windows
@@ -23,5 +23,5 @@ In the Git Bash, connect to your virtual machine using the command `boot2docker 
 
 Then you can run the command:
 ```
-docker run -it --link some-mongo:mongo --rm mongo sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT/test"'
+docker run -it --link snp-mongodb:mongo --rm mongo sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT/test"'
 ```
