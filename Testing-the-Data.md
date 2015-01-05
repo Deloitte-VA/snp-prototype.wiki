@@ -30,3 +30,6 @@ db.runCommand(
 	}
 ).values.length;
 ```
+
+* Query to find "How many patients had a greater than 10mm HG (systolic blood pressure) difference between the right arm and the left arm?
+```
