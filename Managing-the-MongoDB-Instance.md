@@ -10,7 +10,7 @@ In windows, follow this up with the following command
 
 ## Starting the Linux Container with MongoDB
 To start the linux container for the MongoDB instance, run the following command
-`docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb` (In linux, you need to run this command using `sudo`).
+`docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb` (In windows, this should be run in the boot2docker VM - using boot2docker ssh.  In Linux, you need to run this command using `sudo`).
 
 ## Finding the IP address
 In Windows and OSX, you can do this using `boot2docker ip`.  This will be necessary for connecting to this instance.
