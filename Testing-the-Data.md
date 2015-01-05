@@ -33,3 +33,31 @@ db.runCommand(
 
 * Query to find "How many patients had a greater than 10mm HG (systolic blood pressure) difference between the right arm and the left arm?
 ```
+var getUnique = function(arrayIn) {
+	var o = {}, returnVal = [], i, currObj;
+	for (i = 0; currObj = arrayIn[i]; i=i+1) {
+		o[currObj] = 1;
+	};
+	for (currObj in o) {
+		returnVal.push(currObj);
+	};
+	return returnVal;
+};
+
+//assuming there is at least one object
+var findMinMaxObservation = function(observations) {
+	var i, max, min;
+	for (i = 0; i < observations.length; i=i+1) {
+		if (max == null || observations[i].value > max) {
+			max = observations[i].value;
+		}
+		if (min == null || observations[i].value < min) {
+			min = observations[i].value;
+		}
+
+	}
+	return {
+		min: min,
+		max: max
+	}
+```
