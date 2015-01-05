@@ -6,7 +6,7 @@
 4. In the **Git Bash**, run the command `boot2docker up`
 
     _This will start the virtual machine within VirtualBox._
-5. In the **Git Bash**, run the command `boot2docker ssh` to connect to the boot2docker Virtual Machine
+5. In the **Git Bash**, run the command `boot2docker ssh` to connect to the **boot2docker Virtual Machine**
 
     _This will allow you to ssh into the Virtual Machine so that you can execute docker commands.  Please note that as soon as you ssh into the boot2docker Virtual Machine, you will not be able to run additional boot2docker commands.  You will need to open another Git Bash to do that._
 6. In the **boot2docker Virtual Machine**, run the command `docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb`
