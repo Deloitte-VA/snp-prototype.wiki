@@ -1,4 +1,4 @@
-1. Make sure your [requirements are installed](Requirements-(for-OSX)).
+1. Make sure your [requirements](Requirements-(for-OSX)) are installed.
 2. open a terminal
 3. run `boot2docker init`
 4. run `boot2docker up`
