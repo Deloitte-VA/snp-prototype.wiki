@@ -1,4 +1,4 @@
-### Git and MSYS-Git (a.k.a. Git Shell)
+### Git and MSYS-Git (a.k.a. Git Bash)
 Install using the [Microsoft Installer (MSI)](http://git-scm.com/download/win)
 ### VirtualBox
 Download and run the installer from [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
