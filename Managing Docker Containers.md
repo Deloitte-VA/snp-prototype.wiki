@@ -4,7 +4,7 @@ To see running containers, execute the following command:
 docker ps
 ```
 
-To see all containers, execute the following command:
+To see all containers (including stopped ones), execute the following command:
 ```
 docker ps -a
 ```
