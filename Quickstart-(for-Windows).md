@@ -11,7 +11,7 @@
     _This will allow you to ssh into the Virtual Machine so that you can execute docker commands.  Please note that as soon as you ssh into the boot2docker Virtual Machine, you will not be able to run additional boot2docker commands.  You will need to open another Git Bash to do that._
 6. In the **boot2docker Virtual Machine**, run the command `docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb`
 
-    _This will start up a 
+    _This will start up a server container and let it run in the background._ 
 7. In the **boot2docker Virtual Machine**, run the command `docker run -it --link snp-mongodb:mongo --rm mongo sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT/test"'`
 8. Execute your Mongo shell queries.
 9. In the **Mongo shell**, type `exit` when you are done executing queries.
