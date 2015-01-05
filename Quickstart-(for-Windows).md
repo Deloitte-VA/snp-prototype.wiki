@@ -13,6 +13,8 @@
 
     _This will start up a server container and let it run in the background._ 
 7. In the **boot2docker Virtual Machine**, run the command `docker run -it --link snp-mongodb:mongo --rm mongo sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT/test"'`
+
+    _This will start up a client container that will be running Mongo Shell and allow you to interact with it._
 8. Execute your Mongo shell queries.
 9. In the **Mongo shell**, type `exit` when you are done executing queries.
 
