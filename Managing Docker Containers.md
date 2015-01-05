@@ -41,7 +41,7 @@ Once you have finished using the docker process, you can kill it and it will des
 ## Remove the Container
 By default, Docker will leave a process around for inspection.  You are required to manually clean it up yourself.  By adding the `--rm` flag to the `docker run` command, it will automatically clean it up after it has been killed.  However, this isn't compatible with running the `-d` flag (which runs the process in detached mode).  So, you'll likely have to clean up an image or two eventually.  The command follows the following format:
 ```
-docker rm <Process Name>
+docker rm <Container Name>
 ```
 
-You can find the Process Names by looking at [all of the processes](Managing-Docker-Containers#user-content-checking-the-state-of-current-containers)
+You can find the Container Names by looking at [all of the processes](Managing-Docker-Containers#user-content-checking-the-state-of-current-containers)
