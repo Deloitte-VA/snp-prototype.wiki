@@ -1,12 +1,12 @@
 ## Start Boot2Docker
-Not required for Linux.  In Windows and OSX, you must start up the lightweight Linux virtual machine.  In Windows, open MSYS-git, also known as Git shell.  In OSX, open a terminal.
+Not required for Linux.  In Windows and OSX, you must start up the lightweight Linux virtual machine.  In Windows, open MSYS-git, also known as Git Bash.  In OSX, open a terminal.
 
 Type in the following:
 * `boot2docker init` - it will create a lightweight linux virtual machine in VirtualBox.  If it's already created, it will throw an error (which you can ignore)
 * `boot2docker up` - this will start the virtual machine
 
 In windows, follow this up with the following command
-* `boot2docker ssh` - this will allow you to ssh into the virtual machine so that you can execute docker commands
+* `boot2docker ssh` - this will allow you to ssh into the virtual machine so that you can execute docker commands.  Please note that as soon as you ssh into boot2docker, you will not be able to run additional boot2docker commands.  You will need to open another shell to do that.
 
 ## Starting the Linux Container with MongoDB
 To start the linux container for the MongoDB instance, run the following command
