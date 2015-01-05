@@ -70,7 +70,8 @@ var myRightArmEncounters = db.encounters.find(
 	}, {
 		_id: true,
 		"observations.value": true,
-		patient_id: true
+		patient_id: true,
+		date: true
 	}
 ).toArray();
 
