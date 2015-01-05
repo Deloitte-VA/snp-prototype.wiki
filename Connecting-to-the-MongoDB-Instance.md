@@ -1,4 +1,4 @@
- There are a couple of ways to connect to the MongoDB instance, depending on your environment.  If you have MongoDB installed locally, you can connect with your local shell.  However, if you don't have it installed, you can run a MongoDB container with Docker.
+ There are a couple of ways to connect to the MongoDB instance, depending on your environment.  If you have MongoDB installed locally, you can connect with your local shell.  However, if you don't have it installed or you don't want to use the one you have installed, you can run a MongoDB container with Docker.
 
 # With MongoDB Installed Locally
 If you have a MongoDB client installed, you can connect using your locally installed instance.  This is done using the `mongo` binary.  This will open a client shell.  With the current setup, no authentication information will be required.
