@@ -74,7 +74,6 @@ var myRightArmEncounters = db.encounters.find(
 	}
 ).toArray();
 
-//TODO should this be on the same visit?
 for (int i = 0; i < myRightArmEncounters.length; i++) {
 	//query for all left arm encounters that have the same patient for a right arm encounter and a value difference of +-10
 	var minMaxObservation, minObservationValue, maxObservationValue;
