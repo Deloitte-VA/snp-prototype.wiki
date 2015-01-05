@@ -2,7 +2,7 @@
 Not required for Linux.  In Windows and OSX, you must start up the lightweight Linux virtual machine.  In Windows, open MSYS-git, also known as Git shell.  In OSX, open a terminal.
 
 Type in the following:
-* `boot2docker init` - it will create a lightweight linux virtual machine in VirtualBox
+* `boot2docker init` - it will create a lightweight linux virtual machine in VirtualBox.  If it's already created, it will throw an error (which you can ignore)
 * `boot2docker up` - this will start the virtual machine
 
 In windows, follow this up with the following command
