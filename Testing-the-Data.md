@@ -23,7 +23,7 @@ db.runCommand(
 		distinct: "encounters",
 		key: "patient_id", 
 		query: { 
-			"observations.name": {$in: [5695930315, 5695930304, 5695930310]}, 
+			"observations.name": {$in: [5695930304, 5695930310]}, 
 			"observations.name_type": 1, 
 			"observations.value": {$gt: 140}
 		}
@@ -65,7 +65,7 @@ var findMinMaxObservation = function(observations) {
 var patient_ids = [];
 var myRightArmEncounters = db.encounters.find(
 	{
-		"observations.name": 5695444316, 
+		"observations.name": {$in: [5695930304, 5695930310]}, 
 		"observations.name_type": 1
 	}, {
 		_id: true,
@@ -85,7 +85,7 @@ for (int i = 0; i < myRightArmEncounters.length; i++) {
 	var myLeftArmEncounters = db.encounters.find(
 		{ $and: [
 			{
-				"observations.name": 5695444315, 
+				"observations.name": {$in: [5695930304, 5695930310]}, 
 				"observations.name_type": 1, 
 				patient_id: myRightArmEncounters[i].patient_id
 			}, 
