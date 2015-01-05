@@ -7,6 +7,6 @@ There are a number of prerequisites for testing the prototype, which slightly di
 * [Requirements for Windows](Requirements-(for-Windows))
 
 At this point, you can refer to the Quickstart guides, which help to get you started immediately.  If, at any point, you want more details on any of the concepts, feel free to browse around the wiki.
-* Quickstart-(for-OSX)
-* Quickstart-(for-Linux)
-* Quickstart-(for-Windows)
+* [Quickstart for OSX](Quickstart-(for-OSX))
+* [Quickstart for Linux](Quickstart-(for-Linux))
+* [Quickstart for Windows](Quickstart-(for-Windows))
