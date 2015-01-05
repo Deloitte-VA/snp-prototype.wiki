@@ -12,7 +12,7 @@ Run the command `mongo <ip_address>` (Substituting `<ip_address>` with the actua
 # Without MongoDB Installed Locally
 Running without MongoDB installed is just as easy with Docker containers.  Just run the following command and it will create another container, give you access to it, and remove the container when you are done with it.  
 
-Just run the command (this should be run as `sudo` for linux and in Github shell for Windows):
+Just run the command (this should be run as `sudo` for Linux and in Github shell for Windows):
 ```
 docker run -it --link some-mongo:mongo --rm mongo sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT/test"'
 ```
