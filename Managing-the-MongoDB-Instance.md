@@ -15,5 +15,8 @@ To start the linux container for the MongoDB instance, run the following command
 ## Finding the IP address (on non-Linux machines)
 In Windows and OSX, since you are running within a Virtual Machine, you have to find the ip address using the command `boot2docker ip`.  This will be necessary for connecting to this instance.
 
+## Connecting to the MongoDB Instance
+Click through to the article on [Connecting to the MongoDB Instance](Connecting-to-the-MongoDB-Instance)
+
 ## Stopping the Linux Container
 To stop the Linux container, just run the following command `docker kill snp-mongodb` (In linux, you need to run this command using `sudo`).
