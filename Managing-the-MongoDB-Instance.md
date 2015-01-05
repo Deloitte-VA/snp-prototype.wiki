@@ -19,4 +19,4 @@ In Windows and OSX, since you are running within a Virtual Machine, you have to 
 Click through to the article on [Connecting to the MongoDB Instance](Connecting-to-the-MongoDB-Instance)
 
 ## Stopping the Linux Container
-To stop the Linux container, just run the following command `docker kill snp-mongodb` (In linux, you need to run this command using `sudo`).
+To stop the Linux container, just run the following command `docker kill snp-mongodb` (In linux, you need to run this command using `sudo`).  To cleanup, you should likely follow this with a `docker rm snp-mongodb` as well, so that you have no issues starting another container with the same name going forward.
