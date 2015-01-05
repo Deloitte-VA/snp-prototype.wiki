@@ -8,7 +8,7 @@ Type in the following:
 In windows, follow this up with the following command
 * `boot2docker ssh` - this will allow you to ssh into the virtual machine so that you can execute docker commands
 
-## Starting the Linux Container
+## Starting the Linux Container with MongoDB
 To start the linux container for the MongoDB instance, run the following command
 `docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb` (In linux, you need to run this command using `sudo`).
 
