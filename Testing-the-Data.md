@@ -60,4 +60,44 @@ var findMinMaxObservation = function(observations) {
 		min: min,
 		max: max
 	}
+};
+
+var patient_ids = [];
+var myRightArmEncounters = db.encounters.find(
+	{
+		"observations.name": 5695444316, 
+		"observations.name_type": 1
+	}, {
+		_id: true,
+		"observations.value": true,
+		patient_id: true
+	}
+).toArray();
+
+//TODO should this be on the same visit?
+for (int i = 0; i < myRightArmEncounters.length; i++) {
+	//query for all left arm encounters that have the same patient for a right arm encounter and a value difference of +-10
+	var minMaxObservation, minObservationValue, maxObservationValue;
+
+	minMaxObservation = findMinMaxObservation(myRightArmEncounters[i].observations);
+	minObservationValue = minMaxObservation.min;
+	maxObservationValue = minMaxObservation.max;
+	var myLeftArmEncounters = db.encounters.find(
+		{ $and: [
+			{
+				"observations.name": 5695444315, 
+				"observations.name_type": 1, 
+				patient_id: myRightArmEncounters[i].patient_id
+			}, 
+			{ $or: [
+					{"observations.value": { $gt: maxObservationValue+10}}, 
+					{"observations.value": { $lt: minObservationValue-10}}
+			]}
+		]}, 
+	{patient_id: true}).toArray();
+
+	myLeftArmEncounters.forEach(function(obj) { patient_ids.push(obj.patient_id); });
+}
+getUnique(patient_ids).length;
+
 ```
