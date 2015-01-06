@@ -16,7 +16,7 @@ show collections;
 db.encounters.findOne();
 ```
 
-* Query to find "How many patients had a systolic blood pressure (Name) with a value greater than 140mmHg (Value)?"
+* Query to find "How many patients had a Systolic blood pressure with a value greater than 140mmHg (Value)?"
 ```
 db.runCommand(
 	{
