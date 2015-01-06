@@ -4,7 +4,7 @@ Next, use the client to [connect with the MongoDB instance](Connecting-to-the-Mo
 
 Finally, you can run some simple queries to verify that the data exists and run some queries.  
 
-Some checks you can run are the following:
+Some checks you can run are the following (Please note that some of the values are hard coded values that we expect from an external system.  This is based on the [data file](https://github.com/jlgrock/snp-prototype/blob/master/docker/data/test-data.js) that is bootstrapped):
 
 * Check the collections
 ```
