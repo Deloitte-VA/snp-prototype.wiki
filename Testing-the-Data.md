@@ -31,6 +31,26 @@ db.runCommand(
 ).values.length;
 ```
 
+This query can also be run in the aggregation pipeline:
+
+```
+db.encounters.aggregate([
+	{
+		$match: {
+			"observations.name": 5695930304,
+			"observations.name_type": 1,
+			"observations.value": {$gt: 140}	
+		}
+	},
+	{
+		$group: {
+			_id: 1,
+			sum: { $sum: 1 }
+		}
+	}
+]);
+```
+
 * Query to find "How many patients had a greater than 10mm HG (systolic blood pressure) difference between the right arm and the left arm?
 ```
 function contains(a, obj) {
