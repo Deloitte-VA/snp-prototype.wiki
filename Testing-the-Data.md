@@ -51,7 +51,7 @@ db.encounters.aggregate([
 	{
 		$group: {
 			_id: 1,
-			sum: { $sum: 1}
+			sum: { $sum: 1 }
 		}
 	}
 ]).next().sum;
