@@ -44,11 +44,17 @@ db.encounters.aggregate([
 	},
 	{
 		$group: {
+			_id: "$patient_id",
+			patientsum: { $sum: 1 }
+		}
+	},
+	{
+		$group: {
 			_id: 1,
-			sum: { $sum: 1 }
+			sum: { $sum: 1}
 		}
 	}
-]);
+]).next().sum;
 ```
 
 * Query to find "How many patients had a greater than 10mm HG (systolic blood pressure) difference between the right arm and the left arm?
