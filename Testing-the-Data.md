@@ -16,7 +16,7 @@ show collections;
 db.encounters.findOne();
 ```
 
-* Query to find "How many patients had a Systolic blood pressure with a value greater than 140mmHg (Value)?"
+* **Query to find "How many patients had a Systolic blood pressure with a value greater than 140mmHg (Value)?"**
 ```
 db.runCommand(
 	{
@@ -57,7 +57,47 @@ db.encounters.aggregate([
 ]).next().sum;
 ```
 
-* Query to find "How many patients had a greater than 10mm HG (systolic blood pressure) difference between the right arm and the left arm?
+This query can also be run in the map-reduce framework:
+```
+var map1 = function() {
+	var i;
+	
+	for (i=0; i < this.observations.length; i=i+1) {
+		if ( this.observations[i].name == 5695930304 
+				&& this.observations[i].name_type == 1 
+				&& this.observations[i].value > 140 ) {
+			emit( this.patient_id, 1 );
+			return;
+		}
+	}
+};
+
+//to scale without issue, this requires a 2nd-pass over the collection
+var map2 = function() {
+	emit(1, { count: 1 });
+};
+
+//same reduce phase can be run for both
+var reduce = function(key, values) {
+	var count = 0;
+
+ 	values.forEach( function(v) { count += v['count']; } );
+
+	return { count: count };
+};
+
+db.encounters.mapReduce(map1, reduce, { out: "encounters_results" });
+
+db.encounters_results.mapReduce(map2, reduce, { out: "encounters_results_distinct" });
+
+db.encounters_results_distinct.findOne().value.count;
+
+//cleanup the temporary tables
+db.encounters_results.drop();
+db.encounters_results_distinct.drop();
+```
+
+* **Query to find "How many patients had a greater than 10mm HG (systolic blood pressure) difference between the right arm and the left arm?**
 ```
 function contains(a, obj) {
     for (var i = 0; i < a.length; i++) {
