@@ -25,3 +25,6 @@
 ## Performance Gains
 - Provides better performance and more coherent interface (i.e. Has an internal optimization phase that provides improved performance for certain sequence operators)
 - Can determine if it requires only a subset of the fields in the documents to obtain the results (Thus, it will only use those required fields, reducing the amount of data passing through the pipeline)
+
+
+#find()
