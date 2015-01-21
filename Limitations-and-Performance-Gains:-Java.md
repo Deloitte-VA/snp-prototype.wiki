@@ -1,7 +1,7 @@
 # Map-Reduce
 
 ## Limitations
-* Map-reduce operations cannot access certain global functions or properties, such as db
+* Map-reduce operations cannot access certain global functions or properties, such as db (as of MongoDB 2.4)
 
 ## Performance Gains
 * Can perform grouping operations, complex aggregation tasks, and incremental aggregation on continuous growing datasets
