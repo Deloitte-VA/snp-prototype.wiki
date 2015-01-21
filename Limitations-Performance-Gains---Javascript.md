@@ -1,10 +1,9 @@
 
 Map-Reduce (More flexible)
-a.	Limitations
-i.	Result size restrictions
-1.	If aggregate command returns a single document that contains the complete result set, the command will produce an error if the result set exceeds the BSON Document Size limit (16MB)
-ii.	Can only execute one JS function one at a time
-b.	Performance Gains
+1. Limitations
+* Result size restrictions - If aggregate command returns a single document that contains the complete result set, the command will produce an error if the result set exceeds the BSON Document Size limit (16MB)
+* Can only execute one JS function one at a time
+2. Performance Gains
 i.	Can process large data sets
 ii.	Contains several output options (replace, reduce, inline, etc.)
 iii.	Can be used for incremental aggregation over large collections
