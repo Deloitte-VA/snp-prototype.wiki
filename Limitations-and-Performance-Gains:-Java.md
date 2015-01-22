@@ -27,5 +27,7 @@
 # Find()
 
 ## Limitations
+* The batch size of the query results will not exceed 16MB.
+* Most queries will return the 101 documents for the first batch (or enough to exceed 1MB). Subsequent batch size is 4MB.
 
 ## Performance Gains
