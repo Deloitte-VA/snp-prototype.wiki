@@ -30,6 +30,8 @@
 #find()
 
 ## Limitations
-- Batch size limitations (i.e. Query results in batches, which cannot exceed the maximum BSON document size, 16 MB)
+- Batch size limitations (i.e. Query results in batches, which cannot exceed the maximum BSON document size, 16MB)
+- Operations without index, server will need to load all documents in memory
+
 
 ## Performance Gains
