@@ -30,5 +30,6 @@
 #find()
 
 ## Limitations
+- Batch size limitations (i.e. Query results in batches, which cannot exceed the maximum BSON document size, 16 MB)
 
 ## Performance Gains
