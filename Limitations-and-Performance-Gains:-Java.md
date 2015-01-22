@@ -1,3 +1,5 @@
+The Limitations and Performance Gains for the MongoDB Java Driver are very similar to the Limitations and Performance Gains for JavaScript (see [Limitations and Performance Gains: Javascript](https://github.com/jlgrock/snp-prototype/wiki/Limitations-and-Performance-Gains:-Javascript)).
+
 # Map-Reduce
 
 ## Limitations
