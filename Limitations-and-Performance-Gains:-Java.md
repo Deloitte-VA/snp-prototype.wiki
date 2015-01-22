@@ -9,6 +9,7 @@ The Limitations and Performance Gains for the MongoDB Java Driver are very simil
 * Can perform grouping operations, complex aggregation tasks, and incremental aggregation on continuous growing datasets
 * Offers flexibility to aggregation logic through custom functions 
 * Sharding is available 
+* Results can be returned as inline, new collection, merge, replace, or reduce
 
 # Aggregation
 
@@ -19,12 +20,13 @@ The Limitations and Performance Gains for the MongoDB Java Driver are very simil
 
 ## Performance Gains
 * Pipeline operators can be repeated as needed
-* They don’t need to produce one output document for every input document
+* Pipeline operators don’t need to produce one output document for every input document
 * Can generate new documents
 * Can filter out documents
 * Can use the $project pipeline operator to add computed fields, create new virtual sub-objects, and extract sub-fields into the top-level of results 
 * The Java driver provides a new method, DBCollection.aggregate(), which can be used to create aggregation tasks
 * Sharding is available
+* Results can be returned as inline as a document that contains the result set or as a cursor to the result set
 
 # Find()
 
