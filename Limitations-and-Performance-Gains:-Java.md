@@ -29,4 +29,3 @@
 ## Limitations
 
 ## Performance Gains
-* Not limited to 16MB (Find operations output return as a DBCursor not a BSON document)
