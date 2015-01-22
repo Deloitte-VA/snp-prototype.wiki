@@ -31,7 +31,8 @@ The Limitations and Performance Gains for the MongoDB Java Driver are very simil
 # Find()
 
 ## Limitations
-* The batch size of the query results will not exceed 16MB.
-* Most queries will return the 101 documents for the first batch (or enough to exceed 1MB). Subsequent batch size is 4MB.
+* The batch size of the query results will not exceed 16MB
+* Most queries will return the 101 documents for the first batch (or enough to exceed 1MB). Subsequent batch size is 4MB
+* The server must load all the documents in memory to perform a sort on queries with a sort operation without an index
 
 ## Performance Gains
