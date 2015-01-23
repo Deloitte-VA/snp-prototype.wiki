@@ -15,8 +15,15 @@ show collections;
 ```
 db.encounters.findOne();
 ```
+----------------------
+To run the queries below, download the files in the "test queries" folder on GitHub and run the commands listed below (replace "localpath" with the path to the individual files on your local drive). Alternatively, you can copy and paste the queries into the Mongo shell individually to get the same results.
 
 * **Query to find "How many patients had a Systolic blood pressure with a value greater than 140mmHg (Value)?"**
+```
+var x = load("/localpath/query1.js")
+```
+or
+
 ```
 db.runCommand(
 	{
@@ -31,8 +38,12 @@ db.runCommand(
 ).values.length;
 ```
 
-This query can also be run in the aggregation pipeline:
+This query can also be run in the **aggregation pipeline**:
 
+```
+var x = load("/localpath/query1_aggregation.js")
+```
+or
 ```
 db.encounters.aggregate([
 	{
@@ -57,7 +68,12 @@ db.encounters.aggregate([
 ]).next().sum;
 ```
 
-This query can also be run in the map-reduce framework:
+This query can also be run in the **map-reduce framework**:
+
+```
+var x = load("/localpath/query1_mapreduce.js")
+```
+or
 ```
 var map1 = function() {
 	var i;
@@ -98,6 +114,11 @@ db.encounters_results_distinct.drop();
 ```
 
 * **Query to find "How many patients had a greater than 10mm HG (systolic blood pressure) difference between the right arm and the left arm?**
+
+```
+var x = load("/localpath/query2.js")
+```
+or
 ```
 function contains(a, obj) {
     for (var i = 0; i < a.length; i++) {
