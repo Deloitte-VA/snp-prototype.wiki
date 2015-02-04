@@ -1,1 +1,1 @@
-Listed below is a high-level overview of some of the limitations of MongoDB. For more detailed information, please go to the “MongoDB Limitations and Thresholds” website [Limitations of MonoDB] (http://docs.mongodb.org/manual/reference/limits/)
+Listed below is a high-level overview of some of the limitations of MongoDB. For more detailed information, please go to the “MongoDB Limitations and Thresholds” website [Limitations of MongoDB] (http://docs.mongodb.org/manual/reference/limits/)
