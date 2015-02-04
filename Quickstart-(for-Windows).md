@@ -1,4 +1,5 @@
 1. Make sure your [requirements](Requirements-(for-Windows)) are installed.
+
 2. Once the applications have been installed, open MSYS-Git, also known as Git Bash.
 3. In the **Git Bash**, run the command `boot2docker init`.
 
