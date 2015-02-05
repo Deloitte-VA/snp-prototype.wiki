@@ -3,13 +3,13 @@
 3. Run `boot2docker init`
 
     _This will create a lightweight Linux Virtual Machine image within VirtualBox.  If this has already been created, it will throw an error which can be ignored._ 
-4. run `boot2docker up`
+4. Run `boot2docker up`
 
      _This will start the virtual machine within VirtualBox._
-5. run `docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb`
+5. Run `docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb`
 
     _This will start up a server container and let it run in the background._
-6. run `docker run -it --name snp-mongodb-client --link snp-mongodb:mongo --rm jlgrock/snp-prototype-mongodb-client`
+6. Run `docker run -it --name snp-mongodb-client --link snp-mongodb:mongo --rm jlgrock/snp-prototype-mongodb-client`
 
     _This will start up a client container that will be running Mongo Shell and allow you to interact with it._
 7. Execute your Mongo shell queries
