@@ -3,7 +3,7 @@
 5. Run `sudo docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb`
 
     _This will start up a server container and let it run in the background._
-6. Run `sudo docker run -it --link snp-mongodb:mongo --rm mongo sh -c 'exec mongo "$MONGO_PORT_27017_TCP_ADDR:$MONGO_PORT_27017_TCP_PORT/test"'`
+6. Run `sudo docker run -it --name snp-mongodb-client --link snp-mongodb:mongo --rm jlgrock/snp-prototype-mongodb-client`
 
     _This will start up a client container that will be running Mongo Shell and allow you to interact with it._
 7. Execute your Mongo shell queries
