@@ -35,18 +35,15 @@ Listed below is a high-level overview of some of the limitations of MongoDB. For
 * The maximum shard key size is 512 bytes
 * A shard key cannot be changed after sharding the collection
 * An index that specifies a multikey index, a text index or a geospatial index on the shard key fields cannot be a shard key index 
-* Shard keys with monotonically increasing and decreasing keys can influence insert throughput for clusters with high insert volumes
-** However, the cluster can direct insert operations only to a single shard, which creates an insert throughput bottleneck, at any moment
+* Shard keys with monotonically increasing and decreasing keys can influence insert throughput for clusters with high insert volumes (However, the cluster can direct insert operations only to a single shard, which creates an insert throughput bottleneck, at any moment)
 * Once a document is inserted into a sharded collection, document’s value for the field or fields that comprise the shard key cannot be changed (shard key value is immutable)
 
 # Operations
 * Sorted results on field without an index will only be returned if the documents in the sort operation (plus a small overhead) are less than 32 megabytes
 * Pipeline stages have a limit of 100 megabytes of RAM
-* Write commands are limited to 1000 operations
-** Bulk() operations do not have the same limit
+* Write commands are limited to 1000 operations (However, Bulk() operations do not have the same limit)
 * 2d Geospatial queries cannot use the $or operator
-* GeoJSON geometries must have an area less than the area of a single hemisphere for $geoIntersects or $geoWithin queries
-** However, MongoDB makes no guarantees as to which geometry (the specified geometry or the complementary) it uses for geometries equal to a single hemisphere
+* GeoJSON geometries must have an area less than the area of a single hemisphere for $geoIntersects or $geoWithin queries (However, MongoDB makes no guarantees as to which geometry (the specified geometry or the complementary) it uses for geometries equal to a single hemisphere)
 
 # Naming Restrictions
 * Database names are not case sensitive, cannot contain the null character, and must be less than 64 characters 
