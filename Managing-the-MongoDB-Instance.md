@@ -14,7 +14,7 @@ To start the linux container for the MongoDB instance, run the following command
 
 ## Starting the Linux Container with MongoDB Client (and test scripts)
 To start the linux container for the MongoDB instance, run the following command
-`docker run -it --name snp-mongodb-client --link snp-mongodb:mongo --rm jlgrock/snp-prototype-mongodb-client` (In Windows, this should be run in the boot2docker VM - using boot2docker ssh.  In Linux, you need to run this command using `sudo`). This will start the container in the foreground and connect to your STDIO. You will need to open a new terminal window if you still need to access boot2docker or your local linux instance.
+`docker run -it --name snp-mongodb-client --link snp-mongodb:mongo --rm jlgrock/snp-prototype-mongodb-client` (In Windows, this should be run in the boot2docker VM - using boot2docker ssh.  In Linux, you need to run this command using `sudo`). This will start up a client container that will be running Mongo Shell and allow you to interact with it. You will need to open a new terminal window if you still need to access boot2docker or your local linux instance.
 
 
 ## Finding the IP address (on non-Linux machines)
