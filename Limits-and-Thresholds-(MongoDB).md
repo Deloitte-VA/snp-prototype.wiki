@@ -16,13 +16,15 @@ Listed below is a high-level overview of some of the limitations of MongoDB. For
 
 # Data
 * There is no maximum number of documents unless you specify a number in a capped collection (in which case the limit is 232 documents)
+
 ## Single mongod instance memory limitations by operating system
-### Linux 64 terabytes (journaled)
-### Linux 128 terabytes (not journaled)
-### Windows server 2012 R2 and Windows 8.1 64 terabytes (journaled)
-### Windows 128 terabytes (not journaled)
-### Windows (otherwise) 4 terabytes (journaled)
-### Windows (otherwise) 8 terabytes (not journaled)
+
+* Linux 64 terabytes (journaled)
+* Linux 128 terabytes (not journaled)
+* Windows server 2012 R2 and Windows 8.1 64 terabytes (journaled)
+* Windows 128 terabytes (not journaled)
+* Windows (otherwise) 4 terabytes (journaled)
+* Windows (otherwise) 8 terabytes (not journaled)
 
 # Replica Sets
 * The maximum number of members in a Replica set is 12
