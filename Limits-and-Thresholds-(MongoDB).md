@@ -1,4 +1,4 @@
-Listed below is a high-level overview of some of the limitations of MongoDB. For more detailed information, please go to the “MongoDB Limitations and Thresholds” website [Limitations of MongoDB] (http://docs.mongodb.org/manual/reference/limits/)
+Listed below is a high-level overview of some of the limitations of MongoDB. For more detailed information, please go to the [MongoDB Limits and Thresholds] (http://docs.mongodb.org/manual/reference/limits/) website 
 
 # BSON Documents
 * Maximum document size is 16 megabytes
@@ -11,20 +11,20 @@ Listed below is a high-level overview of some of the limitations of MongoDB. For
 # Indexes
 * Total index size limit is 1024 bytes 
 * Collections can have up to 64 indexes
-* Index names cannot have more than 128 characters (including namespace and dot separators i.e. <database name>.<collection name>.$<index name>)
+* Index names cannot have more than 128 characters (including namespace and dot separators)
 * Compound indexes cannot have more than 31 fields 
 
 # Data
 * There is no maximum number of documents unless you specify a number in a capped collection (in which case the limit is 232 documents)
 
-## Single mongod instance memory limitations by operating system
+# Data Size
 
-* Linux 64 terabytes (journaled)
-* Linux 128 terabytes (not journaled)
-* Windows server 2012 R2 and Windows 8.1 64 terabytes (journaled)
-* Windows 128 terabytes (not journaled)
-* Windows (otherwise) 4 terabytes (journaled)
-* Windows (otherwise) 8 terabytes (not journaled)
+* Linux 64 terabytes (Journaled)
+* Linux 128 terabytes (Not Journaled)
+* Windows server 2012 R2 and Windows 8.1 64 terabytes (Journaled)
+* Windows 128 terabytes (Not Journaled)
+* Windows (otherwise) 4 terabytes (Journaled)
+* Windows (otherwise) 8 terabytes (Not Journaled)
 
 # Replica Sets
 * The maximum number of members in a Replica set is 12
@@ -35,8 +35,8 @@ Listed below is a high-level overview of some of the limitations of MongoDB. For
 * The maximum shard key size is 512 bytes
 * A shard key cannot be changed after sharding the collection
 * An index that specifies a multikey index, a text index or a geospatial index on the shard key fields cannot be a shard key index 
-* Shard keys with monotonically increasing and decreasing keys can influence insert throughput for clusters with high insert volumes (However, the cluster can direct insert operations only to a single shard, which creates an insert throughput bottleneck, at any moment)
-* Once a document is inserted into a sharded collection, document’s value for the field or fields that comprise the shard key cannot be changed (shard key value is immutable)
+* Shard keys with monotonically increasing and decreasing keys can influence insert throughput for clusters with high insert volumes (At any moment, however, the cluster can direct insert operations only to a single shard, which creates an insert throughput bottleneck)
+* Once a document is inserted into a sharded collection, the document’s value for the field or fields that comprise the shard key cannot be changed (shard key value is immutable)
 
 # Operations
 * Sorted results on field without an index will only be returned if the documents in the sort operation (plus a small overhead) are less than 32 megabytes
