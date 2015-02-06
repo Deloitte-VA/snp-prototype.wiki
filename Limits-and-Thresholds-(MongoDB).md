@@ -1,4 +1,4 @@
-Listed below is a high-level overview of some of the limitations of MongoDB. For more detailed information, please go to the [MongoDB Limits and Thresholds] (http://docs.mongodb.org/manual/reference/limits/) website 
+Listed below is a high-level overview of some of the limitations of MongoDB. For more detailed information, please go to the [MongoDB Limits and Thresholds] (http://docs.mongodb.org/manual/reference/limits/) website. 
 
 # BSON Documents
 * Maximum document size is 16 megabytes
