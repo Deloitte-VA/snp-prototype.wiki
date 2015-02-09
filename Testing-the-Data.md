@@ -20,7 +20,7 @@ To run the queries below, download the files in the "test queries" folder on Git
 
 * **Query to find "How many patients had a Systolic blood pressure with a value greater than 140mmHg (Value)?"**
 ```
-var x = load("/localpath/query1.js")
+var x = load("/bootstrap/test_queries/query1.js")
 ```
 or
 
@@ -41,7 +41,7 @@ db.runCommand(
 This query can also be run in the **aggregation pipeline**:
 
 ```
-var x = load("/localpath/query1_aggregation.js")
+var x = load("/bootstrap/test_queries/query1_aggregation.js")
 ```
 or
 ```
@@ -71,7 +71,7 @@ db.encounters.aggregate([
 This query can also be run in the **map-reduce framework**:
 
 ```
-var x = load("/localpath/query1_mapreduce.js")
+var x = load("/bootstrap/test_queries/query1_mapreduce.js")
 ```
 or
 ```
@@ -116,7 +116,7 @@ db.encounters_results_distinct.drop();
 * **Query to find "How many patients had a greater than 10mm HG (systolic blood pressure) difference between the right arm and the left arm?**
 
 ```
-var x = load("/localpath/query2.js")
+var x = load("/bootstrap/test_queries/query2.js")
 ```
 or
 ```
