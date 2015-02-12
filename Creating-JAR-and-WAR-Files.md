@@ -8,7 +8,7 @@ Note: Pre-requirements (listed below) are needed before creating the JAR/WAR fil
 - Requirements 
 
 ### Steps:
-Execute the following commands (in order):
+- Execute the following commands (in order):
 
 
 ```
@@ -44,7 +44,7 @@ cd ../../snp
 ```
 
 
-This will prompt version number (0.2, 0.3, etc) and tag (snp-0.1, snp-0.2, etc):
+- This will prompt version number (0.2, 0.3, etc) and tag (snp-0.1, snp-0.2, etc):
 ```
 mvn clean deploy release:clean release:prepare release:perform
 ```
