@@ -12,31 +12,29 @@ Execute the following commands (in order):
 
 
 ```
-1. cd docker/snp-prototype-mongodb
+cd docker/snp-prototype-mongodb
 ```
 
-2. docker build -t jlgrock/snp-prototype-mongodb:0.1 .
 ```
-```
-3. docker push jlgrock/snp-prototype-mongodb:0.1
+docker build -t jlgrock/snp-prototype-mongodb:0.1 .
 ```
 
-4. 
+```
+docker push jlgrock/snp-prototype-mongodb:0.1
+```
+
 ```
 cd ..
 ```
 
-5. 
 ```
 cd snp-prototype-mongodb-client
 ```
 
-6. 
 ```
 docker build -t jlgrock/snp-prototype-mongodb-client:0.1 .
 ```
 
-7. 
 ```
 docker push jlgrock/snp-prototype-mongodb-client:0.1
 ```
