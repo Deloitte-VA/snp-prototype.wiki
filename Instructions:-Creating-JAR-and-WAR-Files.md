@@ -1,1 +1,2 @@
-#
+# Pre-requirements:
+1. 
