@@ -38,3 +38,11 @@ docker build -t jlgrock/snp-prototype-mongodb-client:0.1 .
 ```
 docker push jlgrock/snp-prototype-mongodb-client:0.1
 ```
+
+```
+cd ../../snp
+```
+
+```
+
+```
