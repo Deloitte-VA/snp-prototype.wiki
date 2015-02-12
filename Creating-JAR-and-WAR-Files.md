@@ -12,7 +12,9 @@ Execute the following commands (in order):
 ```    
 cd docker/snp-prototype-mongodb
 ```
+```
 docker build -t jlgrock/snp-prototype-mongodb .
+```
 
 2.
 
