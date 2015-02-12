@@ -9,10 +9,9 @@ Note: Pre-requirements (listed below) are needed before creating the JAR/WAR fil
 
 ### Instructions:
 Execute the following commands (in order):
-```    
-cd docker/snp-prototype-mongodb ```
-docker build -t jlgrock/snp-prototype-mongodb . ```
-```
+```cd docker/snp-prototype-mongodb ```
+```docker build -t jlgrock/snp-prototype-mongodb . ```
+
 
 2.
 
