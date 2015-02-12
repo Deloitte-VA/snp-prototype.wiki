@@ -7,24 +7,17 @@ Note: Pre-requirements (listed below) are needed before creating the JAR/WAR fil
 - Managing the MongoDB Instance
 - Requirements 
 
-### Instructions:
+### Steps:
 Execute the following commands (in order):
 
-1. ```cd docker/snp-prototype-mongodb ```
+1. ```cd docker/snp-prototype-mongodb```
 
-2. ```docker build -t jlgrock/snp-prototype-mongodb:0.1 . ```
+2. ```docker build -t jlgrock/snp-prototype-mongodb:0.1 .```
 
-3. ```
+3. ```docker push jlgrock/snp-prototype-mongodb:0.1```
 
+4. ```cd ..```
 
-2.
+5. ```cd snp-prototype-mongodb-client```
 
-3.
-
-4.
-
-5.
-
-6.
-
-7.
+6. ```docker build -t jlgrock/snp-prototype-mongodb-client:0.1 .```
