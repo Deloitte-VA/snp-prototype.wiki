@@ -44,5 +44,5 @@ cd ../../snp
 ```
 
 ```
-
+mvn clean deploy release:clean release:prepare release:perform
 ```
