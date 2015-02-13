@@ -49,7 +49,7 @@ cd ../../snp
 mvn clean deploy release:clean release:prepare release:perform
 ```
 
-- Log into: __https://oss.sonatype.org/index.html#stagingRepositories__
+- Log into: _https://oss.sonatype.org/index.html#stagingRepositories_
 
 - Make sure that all release artifacts are validated by clicking on the "Close" button (Nexus repository will check with Maven Central)
 
