@@ -8,7 +8,7 @@ Note: Pre-requirements (listed below) are needed before creating the JAR/WAR fil
 - Requirements 
 
 ### Steps:
-- Execute the following commands (in order):
+- Execute the following commands In the [SNP](https://github.com/jlgrock/snp-prototype) Repository (in order):
 
 
 ```
@@ -44,7 +44,7 @@ cd ../../snp
 ```
 
 
-- The next command will prompt version number (0.2, 0.3, etc) and tag (snp-0.1, snp-0.2, etc):
+- The next command will prompt for user interaction.  Set the version number (0.2, 0.3, 1.0, etc) and tag (snp-0.1, snp-0.2, snp-1.0, etc):
 ```
 mvn clean deploy release:clean release:prepare release:perform
 ```
@@ -55,7 +55,15 @@ mvn clean deploy release:clean release:prepare release:perform
 
 - Once completed, click the "Release" button (This will allow world access (via Maven)
 
-- In order to upload artifacts, click on the following links:
-_https://oss.sonatype.org/content/repositories/releases/com/github/jlgrock/snp/core/0.1/_
-_https://oss.sonatype.org/content/repositories/releases/com/github/jlgrock/snp/web/0.1/_
+- In order to download the published artifacts, click on the following links:
+_https://oss.sonatype.org/content/repositories/releases/com/github/jlgrock/snp/core/_
+_https://oss.sonatype.org/content/repositories/releases/com/github/jlgrock/snp/web/_
 
+In the [wiki repository](https://github.com/jlgrock/snp-prototype.wiki), run the following:
+```
+git tag -a <version>
+``` 
+To push the tag:
+```
+git push origin <version>
+```
