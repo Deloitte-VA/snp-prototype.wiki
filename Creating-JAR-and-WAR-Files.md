@@ -49,13 +49,13 @@ cd ../../snp
 mvn clean deploy release:clean release:prepare release:perform
 ```
 
-- Log into: https://oss.sonatype.org/index.html#stagingRepositories
+- Log into: __https://oss.sonatype.org/index.html#stagingRepositories__
 
 - Make sure that all release artifacts are validated by clicking on the "Close" button (Nexus repository will check with Maven Central)
 
 - Once completed, click the "Release" button (This will allow world access (via Maven)
 
 - In order to upload artifacts, click on the following links:
-https://oss.sonatype.org/content/repositories/releases/com/github/jlgrock/snp/core/0.1/
-https://oss.sonatype.org/content/repositories/releases/com/github/jlgrock/snp/web/0.1/
+_https://oss.sonatype.org/content/repositories/releases/com/github/jlgrock/snp/core/0.1/_
+_https://oss.sonatype.org/content/repositories/releases/com/github/jlgrock/snp/web/0.1/_
 
