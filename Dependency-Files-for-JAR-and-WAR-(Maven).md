@@ -1,4 +1,9 @@
-The SNP project is a Maven project, meaning Maven would build the project artifacts (JAR and WAR files) using its build script (pom.xml). When Maven builds the project, it would make sure that all the dependency JAR files are available in the local repository. If any dependency JAR files are not present in the local repository Maven would automatically download them from the internet and populate local repository. The dependency files are specified in the maven script file. For the SNP project there are several dependency JARs. Some key dependency files for the project are:
+## Build Tool: Maven
+This prototype is a Maven project. The Maven build tool was used in order to develop the project's artifacts (JAR and WAR files) via a build script (pom.xml). 
+
+As the project is being built, Maven ensures that all JAR file dependencies are available in the local repository. The dependency files are specified in a Maven script file; if any dependencies are not present within the local repository, they will be automatically be downloaded from Maven Central.
+
+Listed below are the key JAR file dependencies for this prototype:
 
 - spring-core  (For core spring functionality)
 
