@@ -18,4 +18,4 @@ For example, if an external application wants to get certain patient data, it ca
 
 `http://<host>:<port>/web-1.0-SNAPSHOT/patient/<patientID>`
 
-(For example, `http://localhost:8080/web-1.0-SNAPSHOT/patient/10000001`)
+For example, `http://localhost:8080/web-1.0-SNAPSHOT/patient/10000001`
