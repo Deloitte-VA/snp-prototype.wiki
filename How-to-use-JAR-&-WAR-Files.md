@@ -14,7 +14,7 @@ For sample usage of the classes in the core SNP JAR, one can refer to sample dem
 
 The WAR file (web-1.0-SNAPSHOT.war) would be used to deploy the web application (REST web services), on an application server such as Tomcat, so external applications can invoke the deployed web service (via corresponding URL) to interact with the SNP. 
 
-For example, if an external application wants to get certain patient data, it can invoke the following URL after the WSR file has been successfully deployed:
+For example, if an external application wants to get certain patient data, it can invoke the following URL after the WAR file has been successfully deployed:
 
 `http://<host>:<port>/web-1.0-SNAPSHOT/patient/<patientID>`
 (For example, `http://localhost:8080/web-1.0-SNAPSHOT/patient/10000001`)
