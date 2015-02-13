@@ -16,5 +16,5 @@ The WAR file (web-1.0-SNAPSHOT.war) would be used to deploy the web application 
 
 For example, if an external application wants to get certain patient data, it can invoke the following URL after the WSR file has been successfully deployed:
 
-http://<host>:<port>/web-1.0-SNAPSHOT/patient/<patientID> 
-(For example, http://localhost:8080/web-1.0-SNAPSHOT/patient/10000001)
+`http://<host>:<port>/web-1.0-SNAPSHOT/patient/<patientID>`
+(For example, `http://localhost:8080/web-1.0-SNAPSHOT/patient/10000001`)
