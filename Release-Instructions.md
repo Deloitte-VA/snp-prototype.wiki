@@ -59,7 +59,7 @@ mvn clean deploy release:clean release:prepare release:perform
 _https://oss.sonatype.org/content/repositories/releases/com/github/jlgrock/snp/core/_
 _https://oss.sonatype.org/content/repositories/releases/com/github/jlgrock/snp/web/_
 
-In the [wiki repository](https://github.com/jlgrock/snp-prototype.wiki), run the following:
+In the [wiki repository](https://github.com/jlgrock/snp-prototype/wiki), run the following:
 ```
 git tag -a <version>
 ``` 
