@@ -8,13 +8,13 @@ For Maven, add the following dependency:
 <dependency>
     <groupId>com.github.jlgrock.snp</groupId>
     <artifactId>core</artifactId>
-    <version>0.1</version>
+    <version>${snp-version}</version>
 </dependency>
 ```
 
 For Gradle, add the following dependency:
 ```
-compile (group: "com.github.jlgrock.snp", name: "core", version: "${version}")
+compile (group: "com.github.jlgrock.snp", name: "core", version: "${snp-version}")
 ```
 
 For any other build tools, please refer to [Maven Central](http://search.maven.org/#artifactdetails%7Ccom.github.jlgrock.snp%7Csnp%7C0.1%7Cpom) for the details.
