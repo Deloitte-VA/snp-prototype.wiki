@@ -1,4 +1,4 @@
-## Build Tool: Maven
+### Build Tool: Maven
 This prototype is a Maven project. The Maven build tool was used in order to develop the project's artifacts (JAR and WAR files) via a build script (pom.xml). 
 
 As the project is being built, Maven ensures that all JAR file dependencies are available in the local repository. The dependency files are specified in a Maven script file; if any dependencies are not present within the local repository, they will be automatically be downloaded from Maven Central.
