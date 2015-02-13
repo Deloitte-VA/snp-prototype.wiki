@@ -5,7 +5,7 @@ As the project is being built, Maven ensures that all JAR file dependencies are 
 
 Listed below are the key JAR file dependencies for this prototype:
 
-- spring-core  (For core spring functionality)
+- spring-core  (For spring dependency injection functionality)
 
 - spring-webmvc (For web application functionality such as web services deployment via WAR file)
 
@@ -15,7 +15,7 @@ Listed below are the key JAR file dependencies for this prototype:
 
 - jackson-core (For conversion between JSON and Java objects to deal with MongoDB)
 
-- log4j  (For logging functionality)
+- slf4j and log4j  (For logging functionality)
 
 - junit (For automated testing during build)
 
