@@ -20,4 +20,4 @@ For example, if an external application retrieves specific patient data, it will
 ```
 http://<host>:<port>/web-1.0-SNAPSHOT/patient/<patientID>
 ```
-Example URL: _http://localhost:8080/web-1.0-SNAPSHOT/patient/10000001_
+Example URL: http://localhost:8080/web-1.0-SNAPSHOT/patient/10000001
