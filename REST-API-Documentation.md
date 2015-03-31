@@ -20,57 +20,56 @@ _Example_:    http://192.168.59.102:8080/snp-prototype/assertion/3049767496
 _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
 
 **Expected Results for Encounter Controller**:   
-`{  `
-
-    `"id": 3049593922,  `
-    `"patientId": 3049593922,  `
-    `"date": {  `
-        `"year": 8351474,  `
-        `"month": "JULY",  `
-        `"chronology": {  `
-            `"calendarType": "iso8601",  `
-            `"id": "ISO"  `
-        `},  `
-        `"dayOfMonth": 27,  `
-        `"dayOfWeek": "MONDAY",  `
-        `"era": "CE",  `
-        `"dayOfYear": 208,  `
-        `"leapYear": false,  `
-        `"monthValue": 7  `
-    `},  `
-    `"type": -1245373374,  `
-    `"reasonForVisit": "Emergency room visit for heart palpitations.",  `
-    `"observations": [  `
-        `{  `
-            `"name": {  `
-                `"value": 5695930304,  `
-                `"type": "LONG"  `
-            `},  `
-            `"value": {  `
-                `"value": 110,  `
-                `"type": "INTEGER"  `
-            `},  `
-            `"applies": null,  `
-            `"issued": null,  `
-            `"identifier": null,  `
-            `"subject": null  `
-        `},  `
-        `{  `
-            `"name": {  `
-                `"value": 5695930310,  `
-                `"type": "LONG"  `
-            `},  `
-            `"value": {  `
-                `"value": 145,  `
-                `"type": "INTEGER"  `
-            `},  `
-            `"applies": null,  `
-            `"issued": null,  `
-            `"identifier": null,  `
-            `"subject": null  `
-        `}  `
-    `]  `
-`} `
+* `{  `
+*     `"id": 3049593922,  `
+*     `"patientId": 3049593922,  `
+*     `"date": {  `
+*         `"year": 8351474,  `
+*         `"month": "JULY",  `
+*         `"chronology": {  `
+*             `"calendarType": "iso8601",  `
+*             `"id": "ISO"  `
+*         `},  `
+*         `"dayOfMonth": 27,  `
+*         `"dayOfWeek": "MONDAY",  `
+*         `"era": "CE",  `
+*         `"dayOfYear": 208,  `
+*         `"leapYear": false,  `
+*         `"monthValue": 7  `
+*     `},  `
+*     `"type": -1245373374,  `
+*     `"reasonForVisit": "Emergency room visit for heart palpitations.",  `
+*     `"observations": [  `
+*         `{  `
+*             `"name": {  `
+*                 `"value": 5695930304,  `
+*                 `"type": "LONG"  `
+*             `},  `
+*             `"value": {  `
+*                 `"value": 110,  `
+*                 `"type": "INTEGER"  `
+*             `},  `
+*             `"applies": null,  `
+*             `"issued": null,  `
+*             `"identifier": null,  `
+*             `"subject": null  `
+*         `},  `
+*         `{  `
+*             `"name": {  `
+*                 `"value": 5695930310,  `
+*                 `"type": "LONG"  `
+*             `},  `
+*             `"value": {  `
+*                 `"value": 145,  `
+*                 `"type": "INTEGER"  `
+*             `},  `
+*             `"applies": null,  `
+*             `"issued": null,  `
+*             `"identifier": null,  `
+*             `"subject": null  `
+*         `}  `
+*     `]  `
+* `} `
 
 ##Controller for XML Uploads of LEGO Data
 ###Steps:
