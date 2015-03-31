@@ -1,7 +1,9 @@
 1. Make sure your [requirements](Requirements-(for-OSX)) are installed.
-2. Open an OSX terminal window
+
 
 **Running Boot2Docker:**
+
+2. Open an OSX terminal window
 
 1. Run `boot2docker init`
 
