@@ -20,11 +20,11 @@ _Example_:    http://192.168.59.102:8080/snp-prototype/assertion/3049767496
 _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
 
 **Expected Results for Encounter Controller**:   
-`{  `
+ `   {  
 
-    `"id": 3049593922,  `
+        "id": 3049593922,  
 
-  `  "patientId": 3049593922,  `
+    "patientId": 3049593922,  
 
     "date": {  
         "year": 8351474,  
@@ -72,7 +72,7 @@ _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
             "subject": null  
         }  
     ]  
-}`  
+} `
 
 ##Controller for XML Uploads of LEGO Data
 ###Steps:
