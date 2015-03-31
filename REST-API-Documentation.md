@@ -4,27 +4,27 @@
 
 2. Connect to the system, by using the URL below, the following are variables [server], [port], and [id]
 
-Template:    http://`server`:`port`/snp-prototype/assertion/`id`
+_Template_:    http://`server`:`port`/snp-prototype/assertion/`id`
 
-Example:    http://`localhost`:`8080`/snp-prototype/assertion/`304976749`
+_Example_:    http://`localhost`:`8080`/snp-prototype/assertion/`304976749`
 
 ##Controller for Encounter Objects
 ###Steps:
 
 1. The steps are the same as the Assertion Objects; however, connect to the URL shown below (with the same variables: [server], [port], and [id]):
 
-Template:    http://`server`:`port`/snp-prototype/encounter/`id`
+_Template_:    http://`server`:`port`/snp-prototype/encounter/`id`
 
 ##Controller for XML Uploads of LEGO Data
 ###Steps:
 
 1. Connect to system, with the following URL:
 
-Template:    http://`server`:`port`/snp-prototype/lego/`id`
+_Template_:    http://`server`:`port`/snp-prototype/lego/`id`
 
 #Controller for Patient Objects
 ##Steps:
 
 1. Connect to system, with the following URL:
 
-Template:   http://`server`:`port`/snp-prototype/patient/`id`
+_Template_:   http://`server`:`port`/snp-prototype/patient/`id`
