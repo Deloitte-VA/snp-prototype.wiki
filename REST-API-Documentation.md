@@ -8,7 +8,7 @@ _Template_:    http://`server`:`port`/snp-prototype/**assertion**/`id`
 
 _Example_:    http://192.168.59.102:8080/snp-prototype/assertion/3049767496
 
-**Expected Results**:
+**Expected Results for Assertion Controller**:
 
 ##Controller for Encounter Objects
 ###Steps:
@@ -19,7 +19,7 @@ _Example_:    http://192.168.59.102:8080/snp-prototype/assertion/3049767496
 
 _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
 
-**Expected Results**: 
+**Expected Results for Encounter Controller**: 
 
 ##Controller for XML Uploads of LEGO Data
 ###Steps:
@@ -32,7 +32,7 @@ _Template_:    http://`server`:`port`/snp-prototype/**lego**/`id`
 
 _Template_:    http://`server`:`port`/snp-prototype/**upload**/`id`
 
-**Expected Results**:
+**Expected Results for XML Uploads of LEGO Controller**:
 
 ##Controller for Patient Objects
 ###Steps:
@@ -43,4 +43,4 @@ _Template_:    http://`server`:`port`/snp-prototype/**upload**/`id`
 
 _Template_:   http://`server`:`port`/snp-prototype/**patient**/`id`
 
-**Expected Results**:
+**Expected Results for Patient Controller**:
