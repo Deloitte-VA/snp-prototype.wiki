@@ -1,8 +1,8 @@
 #Controller for Assertion Objects
 ##Steps:
-In the HTML header, you will need to specify `Content-Type = application/json`
+1. In the HTML header, you will need to specify `Content-Type = application/json`
 
-For the URL below, the following are variables [server], [port], and [id]
+2. For the URL below, the following are variables [server], [port], and [id]
 
 Template    http://`server`:`port`/snp-prototype/assertion/`id`
 
