@@ -6,7 +6,7 @@
 
 _Template_:    http://`server`:`port`/snp-prototype/assertion/`id`
 
-_Example_:    http://`localhost`:`8080`/snp-prototype/assertion/`304976749`
+_Example_:    http://`192.168.59.103`:`8080`/snp-prototype/assertion/`304976749`
 
 ##Controller for Encounter Objects
 ###Steps:
