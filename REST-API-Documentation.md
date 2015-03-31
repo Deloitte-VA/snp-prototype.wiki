@@ -1,4 +1,4 @@
-##Controller for Assertion Objects
+#Controller for Assertion Objects
 ###Steps:
 1. In the HTML header, specify `Content-Type = application/json`
 
@@ -9,8 +9,14 @@ _Template_:    http://`server`:`port`/snp-prototype/**assertion**/`id`
 _Example_:    http://192.168.59.102:8080/snp-prototype/assertion/3049767496   
 
 ###Expected Results:
-
-##Controller for Encounter Objects
+```
+{
+    "id": 5695930304,
+    "uuid": null,
+    "desc": null
+}
+```
+#Controller for Encounter Objects
 ###Steps:
 
 1. Specify the HTML header: `Content-Type = application/json`
@@ -72,7 +78,7 @@ _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
      ]  
 } 
 ```
-##Controller for XML Uploads of LEGO Data
+#Controller for XML Uploads of LEGO Data
 ###Steps:
 
 1. Specify the HTML header: `Content-Type = application/json`
@@ -83,7 +89,7 @@ _Template_:    http://`server`:`port`/snp-prototype/**lego/upload**/`id`
 
 ###Expected Results:
 
-##Controller for Patient Objects
+#Controller for Patient Objects
 ###Steps:
 
 1. Specify the HTML header: `Content-Type = application/json`
