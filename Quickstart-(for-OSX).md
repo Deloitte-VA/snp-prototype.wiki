@@ -1,4 +1,4 @@
-1. Make sure your [requirements](Requirements-(for-OSX)) are installed.
+Make sure your [requirements](Requirements-(for-OSX)) are installed.
 
 
 **Running Boot2Docker:**
