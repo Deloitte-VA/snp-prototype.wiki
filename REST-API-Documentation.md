@@ -23,9 +23,7 @@ _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
 {  
 
     "id": 3049593922,  
-
     "patientId": 3049593922,  
-
     "date": {  
         "year": 8351474,  
         "month": "JULY",  
