@@ -22,8 +22,8 @@ _Template_:    http://`server`:`port`/snp-prototype/encounter/`id`
 
 _Template_:    http://`server`:`port`/snp-prototype/lego/`id`
 
-#Controller for Patient Objects
-##Steps:
+##Controller for Patient Objects
+###Steps:
 
 1. Connect to system, with the following URL:
 
