@@ -21,7 +21,7 @@
 
 **Running Tomcat Application Container**
 
-1. Run 'docker run -it -p 8080:8080 --rm --link snp-mongodb:mongo jlgrock/snp-prototype-tomcat'
+1. Run `docker run -it -p 8080:8080 --rm --link snp-mongodb:mongo jlgrock/snp-prototype-tomcat`
 
     _This will start up the tomcat application container_
 
