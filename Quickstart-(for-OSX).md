@@ -13,21 +13,19 @@
 
     _This will start up a server container and let it run in the background._
 
-**Running MongoDB**
+**Running MongoDB Queries**
 
 1. Run `docker run -it --name snp-mongodb-client --link snp-mongodb:mongo --rm jlgrock/snp-prototype-mongodb-client`
 
     _This will start up a client container that will be running Mongo Shell and allow you to interact with it._
+
+2. Execute your Mongo shell queries
 
 **Running Tomcat Application Container**
 
 1. Run `docker run -it -p 8080:8080 --rm --link snp-mongodb:mongo jlgrock/snp-prototype-tomcat`
 
     _This will start up the tomcat application container_
-
-**Running MongoDB Queries**
-
-1. Execute your Mongo shell queries
 
 **Exit/Stop/Cleanup**
 
