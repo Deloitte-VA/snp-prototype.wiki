@@ -72,7 +72,7 @@ _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
             "subject": null  
         }  
     ]  
-} `
+} 
 
 ##Controller for XML Uploads of LEGO Data
 ###Steps:
