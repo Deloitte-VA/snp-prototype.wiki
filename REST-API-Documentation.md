@@ -2,7 +2,7 @@
 ###Steps:
 1. In the HTML header, specify `Content-Type = application/json`
 
-2. Connect to the system, by using the URL below, the following are variables [server], [port], and [id]
+2. Connect to the system, by using the URL below, the following are variables [server], [port], and [id] = id of the assertion (pces):
 
 _Template_:    http://`server`:`port`/snp-prototype/assertion/`id`
 
@@ -13,7 +13,7 @@ _Example_:    http://`192.168.59.103`:`8080`/snp-prototype/assertion/`304976749`
 
 1. Specify the HTML header: `Content-Type = application/json`
 
-2. Similar to the Assertion Objects connection step, connect to system via URL shown below (with the same variables: [server], [port], and [id]):
+2. Similar to the Assertion Objects connection step, connect to system via URL shown below (with the same variables: [server], [port], and [id] = id of the encounter):
 
 _Template_:    http://`server`:`port`/snp-prototype/encounter/`id`
 
