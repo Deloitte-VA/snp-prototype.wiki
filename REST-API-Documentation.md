@@ -11,20 +11,26 @@ _Example_:    http://`localhost`:`8080`/snp-prototype/assertion/`304976749`
 ##Controller for Encounter Objects
 ###Steps:
 
-1. The steps are the same as the Assertion Objects; however, connect to system via URL shown below (with the same variables: [server], [port], and [id]):
+1. Specify the HTML header: `Content-Type = application/json`
+
+2. Similar to the Assertion Objects connection step, connect to system via URL shown below (with the same variables: [server], [port], and [id]):
 
 _Template_:    http://`server`:`port`/snp-prototype/encounter/`id`
 
 ##Controller for XML Uploads of LEGO Data
 ###Steps:
 
-1. Connect to the system, with the following URL:
+1. Specify the HTML header: `Content-Type = application/json`
+
+2. Connect to the system, with the following URL:
 
 _Template_:    http://`server`:`port`/snp-prototype/lego/`id`
 
 ##Controller for Patient Objects
 ###Steps:
 
-1. Connect to the system, with the following URL:
+1. Specify the HTML header: `Content-Type = application/json`
+
+2. Connect to the system, with the following URL:
 
 _Template_:   http://`server`:`port`/snp-prototype/patient/`id`
