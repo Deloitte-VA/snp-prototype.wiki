@@ -26,6 +26,8 @@ _Template_:    http://`server`:`port`/snp-prototype/encounter/`id`
 
 _Template_:    http://`server`:`port`/snp-prototype/lego/`id`
 
+_Template_:    http://`server`:`port`/snp-prototype/upload/`id`
+
 ##Controller for Patient Objects
 ###Steps:
 
