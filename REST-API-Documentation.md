@@ -8,6 +8,8 @@ _Template_:    http://`server`:`port`/snp-prototype/assertion/`id`
 
 _Example_:    http://`192.168.59.103`:`8080`/snp-prototype/assertion/`304976749`
 
+**Expected Results**:
+
 ##Controller for Encounter Objects
 ###Steps:
 
@@ -16,6 +18,8 @@ _Example_:    http://`192.168.59.103`:`8080`/snp-prototype/assertion/`304976749`
 2. Similar to the Assertion Objects connection step, connect to system via URL shown below (with the same variables: [server], [port], and [id] = id of the encounter):
 
 _Template_:    http://`server`:`port`/snp-prototype/encounter/`id`
+
+**Expected Results**: 
 
 ##Controller for XML Uploads of LEGO Data
 ###Steps:
@@ -28,6 +32,8 @@ _Template_:    http://`server`:`port`/snp-prototype/lego/`id`
 
 _Template_:    http://`server`:`port`/snp-prototype/upload/`id`
 
+**Expected Results**:
+
 ##Controller for Patient Objects
 ###Steps:
 
@@ -36,3 +42,5 @@ _Template_:    http://`server`:`port`/snp-prototype/upload/`id`
 2. Connect to the system, with the following URL:
 
 _Template_:   http://`server`:`port`/snp-prototype/patient/`id`
+
+**Expected Results**:
