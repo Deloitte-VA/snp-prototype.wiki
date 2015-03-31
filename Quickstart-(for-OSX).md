@@ -5,13 +5,16 @@
     _This will create a lightweight Linux Virtual Machine image within VirtualBox.  If this has already been created, it will throw an error which can be ignored._ 
 
 **Running Boot2Docker:**
+
 1. Run `boot2docker up`
 
      _This will start the virtual machine within VirtualBox._
 2. Run `docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb`
 
     _This will start up a server container and let it run in the background._
+
 **Running MongoDB**
+
 1. Run `docker run -it --name snp-mongodb-client --link snp-mongodb:mongo --rm jlgrock/snp-prototype-mongodb-client`
 
     _This will start up a client container that will be running Mongo Shell and allow you to interact with it._
@@ -19,9 +22,13 @@
 1. Run 'docker run -it -p 8080:8080 --rm --link snp-mongodb:mongo jlgrock/snp-prototype-tomcat'
 
     _This will start up the tomcat application container_
+
 **Running MongoDB Queries**
+
 1. Execute your Mongo shell queries
+
 **Exit/Stop/Cleanup**
+
 1. In the **Mongo shell**, type `exit` when you are done executing queries.
 2. Run `docker kill snp-mongodb`
     _This will stop the mongo server container._
