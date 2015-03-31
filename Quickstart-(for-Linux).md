@@ -15,6 +15,7 @@ Make sure your [requirements for RedHat](Requirements-(for-Redhat-Linux)) or [re
 2. Execute your Mongo shell queries
 
 **Exit/Stop/Cleanup Commands**
+
 1. In the **Mongo shell**, type `exit` when you are done executing queries.
 2. Run `sudo docker kill snp-mongodb`
 
