@@ -18,7 +18,9 @@
 1. Run `docker run -it --name snp-mongodb-client --link snp-mongodb:mongo --rm jlgrock/snp-prototype-mongodb-client`
 
     _This will start up a client container that will be running Mongo Shell and allow you to interact with it._
+
 **Running Tomcat Application Container**
+
 1. Run 'docker run -it -p 8080:8080 --rm --link snp-mongodb:mongo jlgrock/snp-prototype-tomcat'
 
     _This will start up the tomcat application container_
