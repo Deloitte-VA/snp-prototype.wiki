@@ -37,9 +37,9 @@ Template    http://`server`:`port`/snp-prototype/lego/`id`
 
 2. Inject the controller configuration Objects from repository
 
-3. Return the Encounter for the respective <code>id</code>
+3. Return the String that will be returned as an application/XML response for the respective 
 
-4. Then, get the encounter
+4. Then, get the LEGO
 
 #Controller for Patient Objects
 ##Steps:
