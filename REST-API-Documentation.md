@@ -28,7 +28,7 @@ Example result after executing the GET method:
 
 _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
 
-*_**HTTP Method:GET**_
+* _**HTTP Method:GET**_
 
 Example result after executing the GET method:    
 ```
@@ -122,7 +122,7 @@ Example result after executing the GET method:
 ```
 
 ##Controller for XML Uploads of LEGO Data
-*_**Steps**_:
+* _**Steps**_:
 
 1. Specify the HTML header: `Content-Type = application/xml`
 
@@ -130,12 +130,12 @@ Example result after executing the GET method:
 
 _Template_:    http://`server`:`port`/snp-prototype/**lego**
 
-*_**HTTP Method:POST**_
+* _**HTTP Method:POST**_
 
-Example result after executing the POST method: 
+Expected Return Status: 200 OK
 
 _Template_:    http://`server`:`port`/snp-prototype/**lego/upload**
 
-*_**HTTP Method:POST**_
+* _**HTTP Method:POST**_
 
-Example result after executing the POST method: 
+Expected Return Status: 200 OK
