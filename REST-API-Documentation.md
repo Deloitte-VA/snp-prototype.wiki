@@ -8,7 +8,8 @@ _Template_:    http://`server`:`port`/snp-prototype/**assertion**/`id`
 
 _Example_:    http://`192.168.59.102`:`8080`/snp-prototype/assertion/`3049767496`   
 
-###Example Results:
+###HTTP Method:GET
+Example results after executing the GET method: 
 ```
 {
     "id": 5695930304,
@@ -24,6 +25,8 @@ _Example_:    http://`192.168.59.102`:`8080`/snp-prototype/assertion/`3049767496
 2. Similar to the Assertion Objects connection step, connect to system via URL shown below (with the same variables: [server], [port], and [id] = id of the encounter):
 
 _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
+
+###HTTP Method:GET
 
 ###Example Results:   
 ```
@@ -122,6 +125,8 @@ _Template_:   http://`server`:`port`/snp-prototype/**patient**/`id`
 2. Connect to the system, with the following URLs:
 
 _Template_:    http://`server`:`port`/snp-prototype/**lego**
+
+3. Pass in the LEGO XML (below) into
 
 _Template_:    http://`server`:`port`/snp-prototype/**lego/upload**
 
