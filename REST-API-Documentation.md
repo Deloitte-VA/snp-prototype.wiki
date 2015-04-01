@@ -10,6 +10,7 @@ _Template_:    http://`server`:`port`/snp-prototype/**assertion**/`id`
 _Example_:    http://`192.168.59.102`:`8080`/snp-prototype/assertion/`3049767496`   
 
 _**HTTP Method:GET**_
+
 Example result after executing the GET method: 
 ```
 {
@@ -28,6 +29,7 @@ _**Steps**_:
 _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
 
 **_HTTP Method:GET_**
+
 Example result after executing the GET method:    
 ```
 {  
@@ -92,6 +94,7 @@ Example result after executing the GET method:
 _Template_:   http://`server`:`port`/snp-prototype/**patient**/`id`
 
 **_HTTP Method:GET_**
+
 Example result after executing the GET method: 
 ```
 {
@@ -128,9 +131,11 @@ _**Steps**_:
 _Template_:    http://`server`:`port`/snp-prototype/**lego**
 
 _**HTTP Method:POST**_
+
 Example result after executing the POST method: 
 
 _Template_:    http://`server`:`port`/snp-prototype/**lego/upload**
 
 _**HTTP Method:POST**_
+
 Example result after executing the POST method: 
