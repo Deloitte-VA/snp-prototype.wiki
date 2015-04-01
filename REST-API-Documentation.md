@@ -99,3 +99,27 @@ _Template_:    http://`server`:`port`/snp-prototype/**lego/upload**/`id`
 _Template_:   http://`server`:`port`/snp-prototype/**patient**/`id`
 
 ###Example Results:
+```
+{
+    "id": 10000020,
+    "firstName": "Liberty",
+    "middleName": "Vinzent",
+    "lastName": "Coel",
+    "dateOfBirth": {
+        "year": 1955,
+        "month": "APRIL",
+        "dayOfMonth": 15,
+        "dayOfWeek": "FRIDAY",
+        "era": "CE",
+        "dayOfYear": 105,
+        "leapYear": false,
+        "monthValue": 4,
+        "chronology": {
+            "calendarType": "iso8601",
+            "id": "ISO"
+        }
+    },
+    "gender": "MALE",
+    "race": "ASIAN"
+}
+```
