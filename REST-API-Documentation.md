@@ -78,16 +78,6 @@ _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
      ]  
 } 
 ```
-#Controller for XML Uploads of LEGO Data
-###Steps:
-
-1. Specify the HTML header: `Content-Type = application/json`
-
-2. Connect to the system, with the following URLs:
-
-_Template_:    http://`server`:`port`/snp-prototype/**lego/upload**/`id`
-
-###Example Results:
 
 #Controller for Patient Objects
 ###Steps:
@@ -123,3 +113,16 @@ _Template_:   http://`server`:`port`/snp-prototype/**patient**/`id`
     "race": "ASIAN"
 }
 ```
+
+#Controller for XML Uploads of LEGO Data
+###Steps:
+
+1. Specify the HTML header: `Content-Type = application/xml`
+
+2. Connect to the system, with the following URLs:
+
+_Template_:    http://`server`:`port`/snp-prototype/**lego**
+
+_Template_:    http://`server`:`port`/snp-prototype/**lego/upload**
+
+###Example Results:
