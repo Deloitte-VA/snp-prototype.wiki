@@ -1,7 +1,7 @@
 ##Controller for Assertion Objects
-* _**Steps**_:
+* _**HTTP Header**_:
 
-1. In the HTML header, specify `Content-Type = application/json`
+1. In the HTTP header, specify `Content-Type = application/json`
 
 2. Connect to the system, by using the URL below, the following are variables [server], [port], and [id] = id of the assertion (pces): `http://server:port/snp-prototype/assertion/id`
 
@@ -18,9 +18,9 @@ Example result after executing the GET method:
 }
 ```
 ##Controller for Encounter Objects
-* _**Steps**_:
+* _**HTTP Header**_:
 
-1. Specify the HTML header: `Content-Type = application/json`
+1. Specify the HTTP header: `Content-Type = application/json`
 
 2. Similar to the Assertion Objects connection step, connect to system via URL shown below (with the same variables: [server], [port], and [id] = id of the encounter): `http://server:port/snp-prototype/encounter/id`
 
@@ -81,9 +81,9 @@ Example result after executing the GET method:
 ```
 
 ##Controller for Patient Objects
-* _**Steps**_:
+* _**HTTP Header**_:
 
-1. Specify the HTML header: `Content-Type = application/json`
+1. Specify the HTTP header: `Content-Type = application/json`
 
 2. Connect to the system, with the following URL: `http://server:port/snp-prototype/patient/id`
 
@@ -116,9 +116,9 @@ Example result after executing the GET method:
 ```
 
 ##Controller for XML Uploads of LEGO Data
-* _**Steps**_:
+* _**HTTP Header**_:
 
-1. Specify the HTML header: `Content-Type = application/xml`
+1. Specify the HTTP header: `Content-Type = application/xml`
 
 2. Connect to the system, with the following URLs: `http://server:port/snp-prototype/lego`
 
@@ -126,9 +126,9 @@ Example result after executing the GET method:
 
 Expected Return Status: 200 OK
 
-* _**Steps**_:
+* _**HTTP Header**_:
 
-1. Specify the HTML header: `Content-Type = multipart/form-data`
+1. Specify the HTTP header: `Content-Type = multipart/form-data`
 
 2. Connect to the system, with the following URLs: `http://server:port/snp-prototype/lego/upload`
 
