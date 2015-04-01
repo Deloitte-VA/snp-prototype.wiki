@@ -1,5 +1,5 @@
-#Controller for Assertion Objects
-###Steps:
+##Controller for Assertion Objects
+_**Steps**_:
 1. In the HTML header, specify `Content-Type = application/json`
 
 2. Connect to the system, by using the URL below, the following are variables [server], [port], and [id] = id of the assertion (pces):
@@ -8,8 +8,8 @@ _Template_:    http://`server`:`port`/snp-prototype/**assertion**/`id`
 
 _Example_:    http://`192.168.59.102`:`8080`/snp-prototype/assertion/`3049767496`   
 
-###HTTP Method:GET
-Example results after executing the GET method: 
+_**HTTP Method:GET**_
+Example result after executing the GET method: 
 ```
 {
     "id": 5695930304,
@@ -17,8 +17,8 @@ Example results after executing the GET method:
     "desc": null
 }
 ```
-#Controller for Encounter Objects
-###Steps:
+##Controller for Encounter Objects
+_**Steps**_:
 
 1. Specify the HTML header: `Content-Type = application/json`
 
@@ -26,9 +26,8 @@ Example results after executing the GET method:
 
 _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
 
-###HTTP Method:GET
-
-###Example Results:   
+**_HTTP Method:GET_**
+Example result after executing the GET method:    
 ```
 {  
      "id": 3049593922,  
@@ -82,8 +81,8 @@ _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
 } 
 ```
 
-#Controller for Patient Objects
-###Steps:
+##Controller for Patient Objects
+**_Steps_**:
 
 1. Specify the HTML header: `Content-Type = application/json`
 
@@ -91,7 +90,8 @@ _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
 
 _Template_:   http://`server`:`port`/snp-prototype/**patient**/`id`
 
-###Example Results:
+**_HTTP Method:GET_**
+Example result after executing the GET method: 
 ```
 {
     "id": 10000020,
@@ -117,8 +117,8 @@ _Template_:   http://`server`:`port`/snp-prototype/**patient**/`id`
 }
 ```
 
-#Controller for XML Uploads of LEGO Data
-###Steps:
+##Controller for XML Uploads of LEGO Data
+_**Steps**_:
 
 1. Specify the HTML header: `Content-Type = application/xml`
 
@@ -126,8 +126,10 @@ _Template_:   http://`server`:`port`/snp-prototype/**patient**/`id`
 
 _Template_:    http://`server`:`port`/snp-prototype/**lego**
 
-3. Pass in the LEGO XML (below) into
+_**HTTP Method:POST**_
+Example result after executing the POST method: 
 
 _Template_:    http://`server`:`port`/snp-prototype/**lego/upload**
 
-###Example Results:
+_**HTTP Method:POST**_
+Example result after executing the POST method: 
