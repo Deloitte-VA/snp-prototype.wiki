@@ -7,7 +7,7 @@
 
 _Template_:    http://`server`:`port`/snp-prototype/**assertion**/`id`
 
-_Example_:    http://`192.168.59.102`:`8080`/snp-prototype/assertion/`3049767496`   
+Example:    http://`192.168.59.102`:`8080`/snp-prototype/assertion/`3049767496`   
 
 * _**HTTP Method:GET**_
 
@@ -93,7 +93,7 @@ Example result after executing the GET method:
 
 _Template_:   http://`server`:`port`/snp-prototype/**patient**/`id`
 
-*_**HTTP Method:GET**_
+* _**HTTP Method:GET**_
 
 Example result after executing the GET method: 
 ```
@@ -128,13 +128,13 @@ Example result after executing the GET method:
 
 2. Connect to the system, with the following URLs:
 
-_Template_:    http://`server`:`port`/snp-prototype/**lego**
+_Template_1:    http://`server`:`port`/snp-prototype/**lego**
 
 * _**HTTP Method:POST**_
 
 Expected Return Status: 200 OK
 
-_Template_:    http://`server`:`port`/snp-prototype/**lego/upload**
+_Template_2:    http://`server`:`port`/snp-prototype/**lego/upload**
 
 * _**HTTP Method:POST**_
 
