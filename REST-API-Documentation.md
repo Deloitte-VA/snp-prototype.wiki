@@ -1,5 +1,5 @@
 ##Controller for Assertion Objects
-_**Steps**_:
+* _**Steps**_:
 
 1. In the HTML header, specify `Content-Type = application/json`
 
@@ -9,7 +9,7 @@ _Template_:    http://`server`:`port`/snp-prototype/**assertion**/`id`
 
 _Example_:    http://`192.168.59.102`:`8080`/snp-prototype/assertion/`3049767496`   
 
-_**HTTP Method:GET**_
+* _**HTTP Method:GET**_
 
 Example result after executing the GET method: 
 ```
@@ -20,7 +20,7 @@ Example result after executing the GET method:
 }
 ```
 ##Controller for Encounter Objects
-_**Steps**_:
+* _**Steps**_:
 
 1. Specify the HTML header: `Content-Type = application/json`
 
@@ -28,7 +28,7 @@ _**Steps**_:
 
 _Template_:    http://`server`:`port`/snp-prototype/**encounter**/`id`
 
-**_HTTP Method:GET_**
+*_**HTTP Method:GET**_
 
 Example result after executing the GET method:    
 ```
@@ -85,7 +85,7 @@ Example result after executing the GET method:
 ```
 
 ##Controller for Patient Objects
-**_Steps_**:
+*_**Steps**_:
 
 1. Specify the HTML header: `Content-Type = application/json`
 
@@ -93,7 +93,7 @@ Example result after executing the GET method:
 
 _Template_:   http://`server`:`port`/snp-prototype/**patient**/`id`
 
-**_HTTP Method:GET_**
+*_**HTTP Method:GET**_
 
 Example result after executing the GET method: 
 ```
@@ -122,7 +122,7 @@ Example result after executing the GET method:
 ```
 
 ##Controller for XML Uploads of LEGO Data
-_**Steps**_:
+*_**Steps**_:
 
 1. Specify the HTML header: `Content-Type = application/xml`
 
@@ -130,12 +130,12 @@ _**Steps**_:
 
 _Template_:    http://`server`:`port`/snp-prototype/**lego**
 
-_**HTTP Method:POST**_
+*_**HTTP Method:POST**_
 
 Example result after executing the POST method: 
 
 _Template_:    http://`server`:`port`/snp-prototype/**lego/upload**
 
-_**HTTP Method:POST**_
+*_**HTTP Method:POST**_
 
 Example result after executing the POST method: 
