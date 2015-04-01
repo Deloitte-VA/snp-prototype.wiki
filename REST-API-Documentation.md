@@ -81,7 +81,7 @@ Example result after executing the GET method:
 ```
 
 ##Controller for Patient Objects
-*_**Steps**_:
+* _**Steps**_:
 
 1. Specify the HTML header: `Content-Type = application/json`
 
