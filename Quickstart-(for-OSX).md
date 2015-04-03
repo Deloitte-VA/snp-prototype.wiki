@@ -28,7 +28,7 @@ Make sure your [requirements](Requirements-(for-OSX)) are installed.
 
 1. Run `docker run -it -p 8080:8080 --rm --link snp-mongodb:mongo jlgrock/snp-prototype-tomcat`
 
-    _This will start up the tomcat application container_
+    _This will start up the tomcat application container with the web application loaded.  These can then be accessed via the [REST API](REST-API-Documentation)_
 
 **Exit/Stop/Cleanup**
 
