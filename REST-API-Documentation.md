@@ -1,8 +1,9 @@
 ## Resources for Assertion Objects
 * _**HTTP Header**_: `Content-Type = application/json`
-* _**HTTP Method**_:**GET**
-* _**URL**_:`http://[server]:[port]/snp-prototype/assertion/[assertion_id]`
-_Example URL: http://`192.168.59.102`:`8080`/snp-prototype/assertion/`3049767496`_
+* _**HTTP Method**_: GET
+* _**URL**_:`/assertion/[assertion_id]`
+
+_Example URL: `http://192.168.59.102:8080/snp-prototype/assertion/5695930304`_
 
 Example result: 
 ```
@@ -12,10 +13,13 @@ Example result:
     "desc": null
 }
 ```
+
 ## Resources for Encounter Objects
 * _**HTTP Header**_: `Content-Type = application/json`
-* _**HTTP Method**_: **GET**
-* _**URL**_: `http://[server]:[port]/snp-prototype/encounter/[encounter_id]`
+* _**HTTP Method**_: GET
+* _**URL**_: `/encounter/[encounter_id]`
+
+_Example URL: `http://192.168.59.102:8080/snp-prototype/encounter/3049593922`_
 
 Example result:
 ```
@@ -73,8 +77,10 @@ Example result:
 
 ## Resources for Patient Objects
 * _**HTTP Header**_: `Content-Type = application/json`
-* _**HTTP Method**_: **GET**
-* URL: `http://[server]:[port]/snp-prototype/patient/[patient_id]`
+* _**HTTP Method**_: GET
+* URL: `/patient/[patient_id]`
+
+_Example URL: `http://192.168.59.102:8080/snp-prototype/patient/10000020`_
 
 Example result: 
 ```
@@ -104,14 +110,18 @@ Example result:
 
 ## Resources for XML Uploads of LEGO Data
 * _**HTTP Header**_: `Content-Type = application/xml`
-* _**HTTP Method**_: **POST**
-* _**URLs**_: `http://server:port/snp-prototype/lego`
+* _**HTTP Method**_: POST
+* _**URLs**_: `/lego`
 
-Expected Return: Status 200 OK
+_Example URL: `http://192.168.59.102:8080/snp-prototype/lego/lego`_
+
+Expected Return: No content - Status 200 OK
 
 * _**HTTP Header**_: `Content-Type = multipart/form-data`
-* _**HTTP Method**_: **POST**
-* _**URLs**_: `http://server:port/snp-prototype/lego/upload`
+* _**HTTP Method**_: POST
+* _**URLs**_: `/lego/upload`
 
-Expected Return Status: 200 OK
+_Example URL: `http://192.168.59.102:8080/snp-prototype/patient/lego/upload`_
+
+Expected Return: No content - Status 200 OK
 
