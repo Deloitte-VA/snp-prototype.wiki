@@ -1,15 +1,10 @@
-##Controller for Assertion Objects
-* _**HTTP Header**_:
+## Resources for Assertion Objects
+* _**HTTP Header**_: `Content-Type = application/json`
+* _**HTTP Method**_:**GET**
+* _**URL**_:`http://[server]:[port]/snp-prototype/assertion/[assertion_id]`
+_Example URL: http://`192.168.59.102`:`8080`/snp-prototype/assertion/`3049767496`_
 
-1. In the HTTP header, specify `Content-Type = application/json`
-
-2. Connect to the system, by using the URL below, the following are variables [server], [port], and [id] = id of the assertion (pces): `http://server:port/snp-prototype/assertion/id`
-
-Example URL: http://`192.168.59.102`:`8080`/snp-prototype/assertion/`3049767496`   
-
-* _**HTTP Method:GET**_
-
-Example result after executing the GET method: 
+Example result: 
 ```
 {
     "id": 5695930304,
@@ -17,16 +12,12 @@ Example result after executing the GET method:
     "desc": null
 }
 ```
-##Controller for Encounter Objects
-* _**HTTP Header**_:
+## Resources for Encounter Objects
+* _**HTTP Header**_: `Content-Type = application/json`
+* _**HTTP Method**_: **GET**
+* _**URL**_: `http://[server]:[port]/snp-prototype/encounter/[encounter_id]`
 
-1. Specify the HTTP header: `Content-Type = application/json`
-
-2. Similar to the Assertion Objects connection step, connect to system via URL shown below (with the same variables: [server], [port], and [id] = id of the encounter): `http://server:port/snp-prototype/encounter/id`
-
-* _**HTTP Method:GET**_
-
-Example result after executing the GET method:    
+Example result:
 ```
 {  
      "id": 3049593922,  
@@ -80,16 +71,12 @@ Example result after executing the GET method:
 } 
 ```
 
-##Controller for Patient Objects
-* _**HTTP Header**_:
+## Resources for Patient Objects
+* _**HTTP Header**_: `Content-Type = application/json`
+* _**HTTP Method**_: **GET**
+* URL: `http://[server]:[port]/snp-prototype/patient/[patient_id]`
 
-1. Specify the HTTP header: `Content-Type = application/json`
-
-2. Connect to the system, with the following URL: `http://server:port/snp-prototype/patient/id`
-
-* _**HTTP Method:GET**_
-
-Example result after executing the GET method: 
+Example result: 
 ```
 {
     "id": 10000020,
@@ -115,24 +102,16 @@ Example result after executing the GET method:
 }
 ```
 
-##Controller for XML Uploads of LEGO Data
-* _**HTTP Header**_:
+## Resources for XML Uploads of LEGO Data
+* _**HTTP Header**_: `Content-Type = application/xml`
+* _**HTTP Method**_: **POST**
+* _**URLs**_: `http://server:port/snp-prototype/lego`
 
-1. Specify the HTTP header: `Content-Type = application/xml`
+Expected Return: Status 200 OK
 
-2. Connect to the system, with the following URLs: `http://server:port/snp-prototype/lego`
-
-* _**HTTP Method:POST**_
-
-Expected Return Status: 200 OK
-
-* _**HTTP Header**_:
-
-1. Specify the HTTP header: `Content-Type = multipart/form-data`
-
-2. Connect to the system, with the following URLs: `http://server:port/snp-prototype/lego/upload`
-
-* _**HTTP Method:POST**_
+* _**HTTP Header**_: `Content-Type = multipart/form-data`
+* _**HTTP Method**_: **POST**
+* _**URLs**_: `http://server:port/snp-prototype/lego/upload`
 
 Expected Return Status: 200 OK
 
