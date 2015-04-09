@@ -10,9 +10,11 @@ Make sure your [requirements](Requirements-(for-OSX)) are installed.
     _This will create a lightweight Linux Virtual Machine image within VirtualBox.  If this has already been created, it will throw an error which can be ignored._ 
 
 3. Run `boot2docker up`
-
      _This will start the virtual machine within VirtualBox._
-4. Run `docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb`
+
+**Starting MongoDB**
+
+1. Run `docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb`
 
     _This will start up a server container and let it run in the background._
 
