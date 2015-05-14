@@ -12,6 +12,9 @@ Make sure your [requirements](Requirements-(for-OSX)) are installed.
 3. Run `boot2docker up`
      _This will start the virtual machine within VirtualBox._
 
+4. Run `eval "$(boot2docker shellinit)"`
+     _This will set the necessary environment variables._
+
 **Starting MongoDB**
 
 1. Run `docker run -d -p 27017:27017 --name snp-mongodb jlgrock/snp-prototype-mongodb`
