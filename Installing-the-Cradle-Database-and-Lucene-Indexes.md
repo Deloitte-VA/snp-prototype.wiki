@@ -32,25 +32,25 @@ Note that we are using v1.8 in this script.  Please adjust it to make it match t
 1. Extract the cradle database to this folder.
 
 1. If you plan on developing with this code, utilizing the maven jetty plugin, you will need to add the following to your [settings.xml](https://maven.apache.org/settings.html) (replacing the paths with the ones you picked earlier):
-```
-...
-  <profiles>
-    ...
-    <profile>
-      <id>snp-development-config</id>
-      <properties>
-        <default.dir.location>/Your/Upload/Location/Here</default.dir.location>
-        <default.chronicle.location>/Your/Chronicle/Location/Here</default.chronicle.location>
-        <default.index.location>/Your/Upload/Index/Here</default.index.location>
-      </properties>
-    </profile>
-    ...
-  </profiles>
+  ```
   ...
-  <activeProfiles>
+    <profiles>
+      ...
+      <profile>
+        <id>snp-development-config</id>
+        <properties>
+          <default.dir.location>/Your/Upload/Location/Here</default.dir.location>
+          <default.chronicle.location>/Your/Chronicle/Location/Here</default.chronicle.location>
+          <default.index.location>/Your/Upload/Index/Here</default.index.location>
+        </properties>
+      </profile>
+      ...
+    </profiles>
     ...
-    <activeProfile>snp-development-config</activeProfile>
-    ...
-  </activeProfiles>
-...
-```
+    <activeProfiles>
+      ...
+      <activeProfile>snp-development-config</activeProfile>
+      ...
+    </activeProfiles>
+  ...
+  ```
