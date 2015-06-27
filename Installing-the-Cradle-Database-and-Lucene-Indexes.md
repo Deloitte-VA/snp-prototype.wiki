@@ -7,7 +7,7 @@ Note that we are using v1.8 in this script.  Please adjust it to make it match t
 1. Download the cradle database using the following command:
   ```
   mvn org.apache.maven.plugins:maven-dependency-plugin:2.10:get \
-      -DremoteRepositories=http://52.6.46.55/ \
+      -DremoteRepositories=http://myrepo.com/ \
       -DgroupId=gov.vha.solor.modules \
       -DartifactId=snomed \
       -Dclassifier=all.cradle \
@@ -22,7 +22,7 @@ Note that we are using v1.8 in this script.  Please adjust it to make it match t
 1. Download the Lucene indexes using the following command:
   ```
   mvn org.apache.maven.plugins:maven-dependency-plugin:2.10:get \
-      -DremoteRepositories=http://52.6.46.55/ \
+      -DremoteRepositories=http://myrepo.com/ \
       -DgroupId=gov.vha.solor.modules \
       -DartifactId=snomed \
       -Dclassifier=all.lucene \
