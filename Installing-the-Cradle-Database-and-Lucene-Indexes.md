@@ -1,0 +1,56 @@
+Note that we are using v1.8 in this script.  Please adjust it to make it match the version specified in the solor.version property in the [pom.xml file](https://github.com/Deloitte-VA/snp-prototype/blob/master/pom.xml).
+
+1. Create a directory (of your choosing) for the file uploads.
+
+1. Create a directory (of your choosing) for the database and make sure that you are in this directory.
+
+1. Download the cradle database using the following command:
+  ```
+  mvn org.apache.maven.plugins:maven-dependency-plugin:2.10:get \
+      -DremoteRepositories=http://52.6.46.55/ \
+      -DgroupId=gov.vha.solor.modules \
+      -DartifactId=snomed \
+      -Dclassifier=all.cradle \
+      -Dversion=1.8 \
+      -Dpackaging=zip
+  ```
+
+1. Extract the cradle database to this folder.
+
+1. Create a directory (of your choosing) for the indexes and make sure that you are in this directory.
+
+1. Download the Lucene indexes using the following command:
+  ```
+  mvn org.apache.maven.plugins:maven-dependency-plugin:2.10:get \
+      -DremoteRepositories=http://52.6.46.55/ \
+      -DgroupId=gov.vha.solor.modules \
+      -DartifactId=snomed \
+      -Dclassifier=all.lucene \
+      -Dversion=1.8 \
+      -Dpackaging=zip
+  ```
+1. Extract the cradle database to this folder.
+
+1. If you plan on developing with this code, utilizing the maven jetty plugin, you will need to add the following to your [settings.xml](https://maven.apache.org/settings.html) (replacing the paths with the ones you picked earlier):
+```
+...
+  <profiles>
+    ...
+    <profile>
+      <id>snp-development-config</id>
+      <properties>
+        <default.dir.location>/Your/Upload/Location/Here</default.dir.location>
+        <default.chronicle.location>/Your/Chronicle/Location/Here</default.chronicle.location>
+        <default.index.location>/Your/Upload/Index/Here</default.index.location>
+      </properties>
+    </profile>
+    ...
+  </profiles>
+  ...
+  <activeProfiles>
+    ...
+    <activeProfile>snp-development-config</activeProfile>
+    ...
+  </activeProfiles>
+...
+```
