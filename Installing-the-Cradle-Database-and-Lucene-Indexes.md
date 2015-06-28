@@ -15,7 +15,7 @@ Note that we are using v1.8 in this script.  Please adjust it to make it match t
       -Dpackaging=zip
   ```
 
-1. Extract the cradle database to this folder.
+1. Extract the cradle database from your .m2 repository to this folder.
 
 1. Create a directory (of your choosing) for the indexes and make sure that you are in this directory.
 
@@ -29,7 +29,7 @@ Note that we are using v1.8 in this script.  Please adjust it to make it match t
       -Dversion=1.8 \
       -Dpackaging=zip
   ```
-1. Extract the lucene indexes to this folder.
+1. Extract the lucene indexes from your .m2 repository to this folder.
 
 1. If you plan on developing with this code, utilizing the maven jetty plugin, you will need to add the following to your [settings.xml](https://maven.apache.org/settings.html) (replacing the paths with the ones you picked earlier):
   ```
