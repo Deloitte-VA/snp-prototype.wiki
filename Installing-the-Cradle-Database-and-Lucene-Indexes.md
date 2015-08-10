@@ -33,13 +33,13 @@ Note that we are using v1.8 in this script.  Please adjust it to make it match t
 1. Extract the cradle database from your .m2 repository to your database folder and copy the object-chronicles data to your folder. This will be a command something like the following:
 
     ```
-    unzip ~/.m2/repository/gov/vha/solor/modules/snomed/1.8/snomed-1.8-all.cradle.zip && mv snomed-1.8-all.data/object-chronicles/* object-chronicles && rm -rf snomed-1.8-all.data
+    cd /data && unzip ~/.m2/repository/gov/vha/solor/modules/snomed/1.8/snomed-1.8-all.cradle.zip -d /data/ && mv /data/snomed-1.8-all.data/object-chronicles/* /data/object-chronicles && rm -rf /data/snomed-1.8-all.data/
     ```
 
 1. Extract the lucene indexes from your .m2 repository to your indexes folder. This will be a command something like the following:
 
     ```
-    unzip ~/.m2/repository/gov/vha/solor/modules/snomed/1.8/snomed-1.8-all.lucene.zip && mv snomed-1.8-all.data/search/* search && rm -rf snomed-1.8-all.data
+    cd /data && unzip ~/.m2/repository/gov/vha/solor/modules/snomed/1.8/snomed-1.8-all.lucene.zip -d /data/ && mv /data/snomed-1.8-all.data/search/* /data/search && rm -rf /data/snomed-1.8-all.data
     ```
 
 
