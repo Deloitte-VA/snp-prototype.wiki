@@ -25,7 +25,7 @@ Note that we are using v1.11 in this script.  Please adjust it to make it match 
       -DgroupId=gov.vha.solor.modules \
       -DartifactId=snomed \
       -Dclassifier=all.cradle \
-      -Dversion=1.8 \
+      -Dversion=1.11 \
       -Dpackaging=zip
   ```
 
@@ -36,7 +36,7 @@ Note that we are using v1.11 in this script.  Please adjust it to make it match 
       -DgroupId=gov.vha.solor.modules \
       -DartifactId=snomed \
       -Dclassifier=all.lucene \
-      -Dversion=1.8 \
+      -Dversion=1.11 \
       -Dpackaging=zip
   ```
 
