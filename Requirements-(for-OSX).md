@@ -12,4 +12,15 @@ Docker is used for Linux Container Management and Boot2docker is used for managi
 You will need the mongo shell client tools to connect to the MongoDB instance. However, you can use Docker for this as well, which is why this is optional.  For a simple package install, you must install Homebrew first, then run the installation command `brew install mongodb`
 
 ### Install the Ochre Database with Newton's Cradle and Indexes
-Follow the instructions [here](Installing-the-Cradle-Database-and-Lucene-Indexes) to install.
+
+via curl
+
+```
+sh -c "$(curl -fsSL https://raw.github.com/Deloitte-VA/snp-prototype/master/download.sh)"
+```
+
+via wget
+
+```
+sh -c "$(wget https://raw.github.com/Deloitte-VA/snp-prototype/master/download.sh -O -)"
+```
