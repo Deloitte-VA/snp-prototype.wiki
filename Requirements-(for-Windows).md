@@ -7,7 +7,7 @@ Install using the newest [Microsoft Installer (MSI)](https://github.com/boot2doc
 ### MongoDB (optional)
 You may want the mongo shell client tools to connect to the MongoDB instance.  However, you can use Docker for this as well, which is why this is optional. To install this, download and execute the appropriate installer from the [10gen downloads page](http://www.mongodb.org/downloads)
 
-
+### Install the Ochre Database with Newton's Cradle and Indexes
 Note that we are using v1.11 in this script.  Please adjust it to make it match the version specified in the solor.version property in the [pom.xml file](https://github.com/Deloitte-VA/snp-prototype/blob/master/pom.xml).
 
 1. Create a top level directory (e.g. "/data")
