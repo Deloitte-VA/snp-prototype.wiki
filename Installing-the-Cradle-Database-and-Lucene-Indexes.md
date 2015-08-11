@@ -12,16 +12,16 @@ via wget
 sh -c "$(wget https://raw.github.com/Deloitte-VA/snp-prototype/master/download.sh -O -)"
 ```
 
-## Windows
-Note that we are using v1.11 in this script.  Please adjust it to make it match the version specified in the solor.version property in the [pom.xml file](https://github.com/Deloitte-VA/snp-prototype/blob/master/pom.xml).
+## Install the Ochre Database with Newton's Cradle and Indexes
+Note that we are using v1.11 in these instructions.
 
-1. Create a top level directory (e.g. "/data")
+1. Create a top level directory (e.g. "C:\data")
 
-1. Create a directory (of your choosing) for the file uploads. (e.g. _/data/uploads_)
+1. Create a directory (of your choosing) for the file uploads. (e.g. _C:\data\uploads_)
 
-1. Create a directory (of your choosing) for the database and make sure that you are in this directory. (e.g. _/data/object-chronicles_)
+1. Create a directory (of your choosing) for the database and make sure that you are in this directory. (e.g. _C:\data\object-chronicles_)
 
-1. Create a directory (of your choosing) for the indexes and make sure that you are in this directory. (e.g. _/data/search_)
+1. Create a directory (of your choosing) for the indexes and make sure that you are in this directory. (e.g. _C:\data\search_)
 
 1. Download the cradle database using the following command:
   ```
@@ -30,7 +30,7 @@ Note that we are using v1.11 in this script.  Please adjust it to make it match 
       -DgroupId=gov.vha.solor.modules \
       -DartifactId=snomed \
       -Dclassifier=all.cradle \
-      -Dversion=1.8 \
+      -Dversion=1.11 \
       -Dpackaging=zip
   ```
 
@@ -41,7 +41,7 @@ Note that we are using v1.11 in this script.  Please adjust it to make it match 
       -DgroupId=gov.vha.solor.modules \
       -DartifactId=snomed \
       -Dclassifier=all.lucene \
-      -Dversion=1.8 \
+      -Dversion=1.11 \
       -Dpackaging=zip
   ```
 
