@@ -34,3 +34,4 @@ For example, if an external application retrieves specific patient data, it will
 Example URL: http://localhost:8080/snp-web-0.1/patient/10000001
 ```
 
+For more information about the REST APIs, please refer to the entry [REST-API-Documentation](REST-API-Documentation)
