@@ -30,8 +30,6 @@ For example, if an external application retrieves specific patient data, it will
 Example URL: http://localhost:8080/snp-web-0.1/patient/10000001
 ```
 
-### Sample Demo Programs
-
-In addition to the queries done by the web application, there are a number of manual queries defined.  Sample demo programs in the source code in the package `com.github.jlgrock.snp.core.sample`.
-
+###
+Although we make it very easy to use the web application independently, it is much easier to use the Docker containers to get started.  Should you decide to set up in your own environment, you can use the Docker environment as a template and modify to suit your needs.  To use the Docker environments, please see either the Quickstart guides (appropriate to your OS) or the entry on [Managing-Docker-Containers](Managing-Docker-Containers)
 
