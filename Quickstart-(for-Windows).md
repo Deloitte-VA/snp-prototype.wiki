@@ -25,9 +25,9 @@ Make sure your [requirements](Requirements-(for-Windows)) are installed.
 
 **Running Tomcat Application Container**
 
-1. Run `docker run -it -p 8080:8080 --rm --link deloitte-mongodb:mongo deloitteva/docker-snp`
+1. Run `docker run -it -p 8080:8080 --rm --link deloitte-mongodb:mongo -v /c/mydata:/data deloitteva/docker-snp`
 
-    _This will start up the tomcat application container_
+    _This will start up the tomcat application container with the web application loaded.  Note that it is assumed that you have downloaded the data files to the C:\mydata directory.  Please adjust this accordingly.  Once the system has started up (which can take a couple of minutes), REST points can then be accessed via the [REST API](REST-API-Documentation)_
 
 **Exit/Stop/Cleanup**
 
