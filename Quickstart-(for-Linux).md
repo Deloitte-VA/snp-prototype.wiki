@@ -3,7 +3,7 @@ Make sure your [requirements for RedHat](Requirements-(for-Redhat-Linux)) or [re
 **Starting up a Server Container as an Administrator**
 
 1. Open a terminal window
-2. Run `sudo docker run -d -p 27017:27017 --name snp-mongodb deloitteva/docker-mongodb`
+2. Run `sudo docker run -d -p 27017:27017 --name deloitte-mongodb deloitteva/docker-mongodb`
 
     _This will start up a server container and let it run in the background._
 
@@ -16,9 +16,9 @@ Make sure your [requirements for RedHat](Requirements-(for-Redhat-Linux)) or [re
 
 **Running Tomcat Application Container**
 
-1. Run `docker run -it -p 8080:8080 --rm --link deloitte-mongodb:mongo deloitteva/docker-snp`
+1. Run `sudo docker run -it -p 8080:8080 --rm --link deloitte-mongodb:mongo -v /mydata:/data deloitteva/docker-snp`
 
-    _This will start up the tomcat application container_
+    _This will start up the tomcat application container with the web application loaded.  Note that it is assumed that you have downloaded the data files to the /mydata directory.  Please adjust this accordingly.  Once the system has started up (which can take a couple of minutes), REST points can then be accessed via the [REST API](REST-API-Documentation)_
 
 **Exit/Stop/Cleanup Commands**
 
