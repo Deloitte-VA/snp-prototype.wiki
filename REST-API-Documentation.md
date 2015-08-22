@@ -3,7 +3,7 @@
 * _**HTTP Method**_: GET
 * _**URL**_:`/services/assertion/[assertion_id]`
 
-_Example URL: `http://192.168.59.102:8080/snp-prototype/services/assertion/5695930304`_
+_Example URL: `http://192.168.59.102:8080/snpweb/services/assertion/5695930304`_
 
 Example result: 
 ```
@@ -19,7 +19,7 @@ Example result:
 * _**HTTP Method**_: GET
 * _**URL**_: `/services/encounter/[encounter_id]`
 
-_Example URL: `http://192.168.59.102:8080/snp-prototype/services/encounter/55a7fab8daafacc0dc684f75`_
+_Example URL: `http://192.168.59.102:8080/snpweb/services/encounter/55a7fab8daafacc0dc684f75`_
 
 Example result:
 ```
@@ -80,7 +80,7 @@ Example result:
 * _**HTTP Method**_: GET
 * URL: `/services/patient/[patient_id]`
 
-_Example URL: `http://192.168.59.102:8080/snp-prototype/services/patient/55a7d59bdaafacc0dc684f44`_
+_Example URL: `http://192.168.59.102:8080/snpweb/services/patient/55a7d59bdaafacc0dc684f44`_
 
 Example result: 
 ```
@@ -115,7 +115,7 @@ Example result:
 * _**File Content-Type**_: application/lego+xml
 * _**HTTP Method**_: POST
 * _**URLs**_: `/services/classifier`
-_Example URL: `http://192.168.59.102:8080/snp-prototype/services/classifier/`_
+_Example URL: `http://192.168.59.102:8080/snpweb/services/classifier/`_
 
 Lego data currently represents the question/answer pairs in the form of [Post Coordinated Expressions](http://ontogenesis.knowledgeblog.org/1305) that can be used to classify patient data.  To upload question/answer pairs, in the format of Lego XML.  Currently, SNP can process Destination, Discernable, Expression, Lego, and LegoList tags, classify these and store these to the appropriate collections in MongoDB.
 
@@ -126,7 +126,7 @@ Expected Return: No content - Status 200 OK
 * _**File Content-Type**_: application/fhir+xml
 * _**HTTP Method**_: POST
 * _**URLs**_: `/services/classifier`
-_Example URL: `http://192.168.59.102:8080/snp-prototype/services/classifier/`_
+_Example URL: `http://192.168.59.102:8080/snpweb/services/classifier/`_
 Expected Return: No content - Status 200 OK
 
 Fhir Documents currently represent the patient data representing one or more visits to a health care provider.  The Fhir processor can currently handle Condition, Encounter, Observation, Patient, and Procedure tags.  Although it is possible to store Post Coordinated Expressions in the form of Strings, SNP cannot currently process these.  Also, it is currently not possible to ingest Fhir Bundles.  Each Fhir element must currently be processed individually.
@@ -136,7 +136,7 @@ Fhir Documents currently represent the patient data representing one or more vis
 * _**HTTP Method**_: GET
 * URL: `/services/classifier/[nid]`
 
-_Example URL: `http://192.168.59.102:8080/snp-prototype/services/classifier/5`_
+_Example URL: `http://192.168.59.102:8080/snpweb/services/classifier/5`_
 
 Example result: 
 
