@@ -18,7 +18,7 @@ Make sure your [requirements](Requirements-(for-Windows)) are installed.
 
 **Running MongoDB queries**
 
-6. In the **boot2docker Virtual Machine**, run the command `docker run -it --name deloitte-mongodb-client --link deloitte-mongodb:mongo --rm deloitteva/docker-mongodb-client`
+6. In the **Docker Virtual Machine**, run the command `docker run -it --name deloitte-mongodb-client --link deloitte-mongodb:mongo --rm deloitteva/docker-mongodb-client`
 
     _This will start up a client container that will be running Mongo Shell and allow you to interact with it._
 7. Execute your Mongo shell queries.
@@ -34,9 +34,9 @@ Make sure your [requirements](Requirements-(for-Windows)) are installed.
 1. In the **Mongo shell**, type `exit` when you are done executing queries.
 
     _This will both exit the mongo shell, as well as delete the container that was executing the mongo queries._
-2. In the **boot2docker Virtual Machine**, run `docker kill deloitte-mongodb`
+2. In the **Docker Virtual Machine**, run `docker kill deloitte-mongodb`
 
     _This will stop the mongo server container._
-3. In the **boot2docker Virtual Machine**, run `docker rm deloitte-mongodb`
+3. In the **Docker Virtual Machine**, run `docker rm deloitte-mongodb`
 
     _This will help to cleanup and avoid issues starting another container with the same name going forward._
