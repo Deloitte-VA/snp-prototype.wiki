@@ -9,7 +9,7 @@ Make sure your [requirements](Requirements-(for-Windows)) are installed.
 3. In the **Git Bash**, run the command `docker-machine start default`
 
     _This will start the virtual machine within VirtualBox._
-4. In the **Git Bash**, run the command `docker-machine ssh` to connect to the **boot2docker Virtual Machine**
+4. In the **Git Bash**, run the command `docker-machine ssh default` to connect to the **Docker Virtual Machine**
 
     _This will allow you to ssh into the Virtual Machine so that you can execute docker commands.  Please note that as soon as you ssh into the docker machine Virtual Machine, you will not be able to run additional docker machine commands.  You will need to open another Git Bash to do that._
 5. In the **boot2docker Virtual Machine**, run the command `docker run -d -p 27017:27017 --name deloitte-mongodb deloitteva/docker-mongodb`
