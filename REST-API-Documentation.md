@@ -1,4 +1,5 @@
 ## Resources for Classified Assertion Objects
+This REST endpoint pulls back the classified post coordinated expression/assertion
 * _**HTTP Header**_: `Content-Type = application/json`
 * _**HTTP Method**_: GET
 * _**URL**_:`/services/assertion/[assertion_id]`
@@ -15,6 +16,7 @@ Example result:
 ```
 
 ## Resources for Encounter Objects
+This REST endpoint pulls back the encounter domain object, by the id
 * _**HTTP Header**_: `Content-Type = application/json`
 * _**HTTP Method**_: GET
 * _**URL**_: `/services/encounter/[encounter_id]`
@@ -76,6 +78,7 @@ Example result:
 ```
 
 ## Resources for Patient Objects
+This REST endpoint pulls back the patient domain object, by the id
 * _**HTTP Header**_: `Content-Type = application/json`
 * _**HTTP Method**_: GET
 * URL: `/services/patient/[patient_id]`
@@ -107,6 +110,14 @@ Example result:
     "race": "ASIAN"
 }
 ```
+
+## Resources for Patient Searches
+This will do a search for any patient that has an observation that matches any kind of observation matching the post coordinated expression passed in.  Specifically, it matches the post coordinated expression by native identifier (nid). 
+* _**HTTP Header**_: `Content-Type = application/json`
+* _**HTTP Method**_: GET
+* URL: `/services/patient/search?observation=4&provenance=6&value=12` or `/services/patient/search?observation=4`
+
+_Example URL: `http://192.168.59.102:8080/snpweb/services/patient/search?observation=4,provenance=6,value=12` or `http://192.168.59.102:8080/snpweb/services/patient/search?observation=4`_
 
 ## Resources for Uploading Data
 
