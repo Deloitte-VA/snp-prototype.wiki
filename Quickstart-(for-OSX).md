@@ -15,7 +15,7 @@ Make sure your [requirements](Requirements-(for-OSX)) are installed.
 4. Run `eval "$(docker-machine env default)"`
      _This will set the necessary environment variables._
 
-5. Map the directory `/data` to data, using VirtualBox, using the settings.
+5. Map the directory `/data` to data and the virtual machine memory to at least 6GB, using VirtualBox, using the settings.
 ![Map Drive](map-drive.png)
 
 5. Run `docker-machine ssh default`
@@ -45,7 +45,7 @@ Make sure your [requirements](Requirements-(for-OSX)) are installed.
 
 1. Run `docker run -it -p 8080:8080 --rm --link deloitte-mongodb:mongo -v /data:/data deloitteva/docker-snp`
 
-    _This will start up the tomcat application container with the web application loaded.  Note that it is assumed that you have downloaded the data files to the /data directory.  Please adjust this accordingly.  Once the system has started up (which can take a couple of minutes), REST points can then be accessed via the [REST API](REST-API-Documentation)_
+    _This will start up the tomcat application container with the web application loaded.  Note that it is assumed that you have downloaded the data files to the /data directory.  Please adjust this accordingly.  Once the system has started up (which can take a couple of minutes), REST points can then be accessed via the [REST API](REST-API-Documentation).  Please note that the IP address can be determined by running `docker-machine ip default`.  For example, your full address will be something to the nature of `http://192.168.99.100:8080/snpweb/`_
 
 **Exit/Stop/Cleanup**
 
