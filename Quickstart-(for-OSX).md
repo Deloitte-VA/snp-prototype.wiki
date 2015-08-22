@@ -9,22 +9,22 @@ Make sure your [requirements](Requirements-(for-OSX)) are installed.
 
     _This will create a lightweight Linux Virtual Machine image within VirtualBox.  You can adjust the driver to point to another virtual machine, such as VMWare Fusion, if you would like.  If this has already been created, it will throw an error which can be ignored._
 
-3. Run `docker-machine start default`
-     _This will start the virtual machine within VirtualBox._
-
-4. Run `eval "$(docker-machine env default)"`
-     _This will set the necessary environment variables._
-
-5. Map the directory `/data` to data and the virtual machine memory to at least 6GB, using VirtualBox, using the settings.
+3. Map the directory `/data` to data and the virtual machine memory to at least 6GB, using VirtualBox, using the settings.
 ![Map Drive](map-drive.png)
 
-5. Run `docker-machine ssh default`
+4. Run `docker-machine start default`
+     _This will start the virtual machine within VirtualBox._
+
+5. Run `eval "$(docker-machine env default)"`
+     _This will set the necessary environment variables._
+
+6. Run `docker-machine ssh default`
      _This will connect the the docker virtual machine using SSH_
 
-6. Run `sudo mkdir /data && mount -t vboxsf data /data/`
+7. Run `sudo mkdir /data && mount -t vboxsf data /data/`
      _This mounts a directory on your local filesystem to the Linux virtual machine._
 
-7. Run `exit`.
+8. Run `exit`.
      _To exit the Virtual Machine_
 
 **Starting MongoDB**
