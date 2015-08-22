@@ -7,7 +7,7 @@ To access the code in this repository, make sure to install Git.  For a simple p
 ### VirtualBox
 Download and run the installer from [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
 ### Docker
-Docker is used for Linux Container Management and Boot2docker is used for managing a tiny linux container in VirtualBox. This allows you to spool up a preconfigured machine with a simple command.  Docker requires Virtualbox to be installed.  For a simple package install, you must first install Homebrew, then run the installation command `brew install docker boot2docker`.  For detailed installation instructions, go to the [Docker Installation pages](https://docs.docker.com/installation/).
+Docker is used for Linux Container Management and Boot2docker is used for managing a tiny linux container in VirtualBox. This allows you to spool up a preconfigured machine with a simple command.  Docker requires Virtualbox to be installed.  For a simple package install, you must first install Homebrew, then run the installation command `brew install docker docker-machine`.  For detailed installation instructions, go to the [Docker Installation pages](https://docs.docker.com/installation/).
 ### MongoDB (Optional)
 You will need the mongo shell client tools to connect to the MongoDB instance. However, you can use Docker for this as well, which is why this is optional.  For a simple package install, you must install Homebrew first, then run the installation command `brew install mongodb`
 
