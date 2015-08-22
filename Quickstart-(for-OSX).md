@@ -13,18 +13,23 @@ Make sure your [requirements](Requirements-(for-OSX)) are installed.
 ![Map Drive](map-drive.png)
 
 4. Run `docker-machine start default`
+
      _This will start the virtual machine within VirtualBox._
 
 5. Run `eval "$(docker-machine env default)"`
+
      _This will set the necessary environment variables._
 
 6. Run `docker-machine ssh default`
+
      _This will connect the the docker virtual machine using SSH_
 
 7. Run `sudo mkdir /data && mount -t vboxsf data /data/`
+
      _This mounts a directory on your local filesystem to the Linux virtual machine._
 
 8. Run `exit`.
+
      _To exit the Virtual Machine_
 
 **Starting MongoDB**
