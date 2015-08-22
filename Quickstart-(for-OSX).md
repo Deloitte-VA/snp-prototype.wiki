@@ -15,6 +15,18 @@ Make sure your [requirements](Requirements-(for-OSX)) are installed.
 4. Run `eval "$(docker-machine env default)"`
      _This will set the necessary environment variables._
 
+5. Map the directory `/data`, using VirtualBox, using the settings.
+![Map Drive](map-drive.png)
+
+5. Run `docker-machine ssh default`
+     _This will connect the the docker virtual machine using SSH_
+
+6. Run `sudo mkdir /data && mount -t vboxsf data /data/`
+     _This mounts a directory on your local filesystem to the Linux virtual machine._
+
+7. Run `exit`.
+     _To exit the Virtual Machine_
+
 **Starting MongoDB**
 
 1. Run `docker run -d -p 27017:27017 --name deloitte-mongodb deloitteva/docker-mongodb`
@@ -31,9 +43,9 @@ Make sure your [requirements](Requirements-(for-OSX)) are installed.
 
 **Running Tomcat Application Container**
 
-1. Run `docker run -it -p 8080:8080 --rm --link deloitte-mongodb:mongo -v /mydata:/data deloitteva/docker-snp`
+1. Run `docker run -it -p 8080:8080 --rm --link deloitte-mongodb:mongo -v /data:/data deloitteva/docker-snp`
 
-    _This will start up the tomcat application container with the web application loaded.  Note that it is assumed that you have downloaded the data files to the /mydata directory.  Please adjust this accordingly.  Once the system has started up (which can take a couple of minutes), REST points can then be accessed via the [REST API](REST-API-Documentation)_
+    _This will start up the tomcat application container with the web application loaded.  Note that it is assumed that you have downloaded the data files to the /data directory.  Please adjust this accordingly.  Once the system has started up (which can take a couple of minutes), REST points can then be accessed via the [REST API](REST-API-Documentation)_
 
 **Exit/Stop/Cleanup**
 
