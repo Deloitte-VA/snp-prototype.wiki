@@ -1,9 +1,15 @@
 ### Git and MSYS-Git (a.k.a. Git Bash)
 Install using the [Microsoft Installer (MSI)](http://git-scm.com/download/win)
+
 ### VirtualBox
 Download and run the installer from [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
-### Boot2Docker and Docker
-Install using the newest [Microsoft Installer (MSI)](https://github.com/boot2docker/windows-installer/releases).
+
+### Docker Machine
+The platform for running Docker containers.  This creates and manages tiny linux containers in VirtualBox (or a number of other Virtual Machines).  Either use the [Docker Machine Install Guide](https://docs.docker.com/machine/install-machine/#os-x-and-windows) or just install via homebrew using the command `brew install docker-machine`.
+
+### Docker
+Install using the newest [Microsoft Installer (MSI)](https://docs.docker.com/windows/step_one/).
+
 ### MongoDB (optional)
 You may want the mongo shell client tools to connect to the MongoDB instance.  However, you can use Docker for this as well, which is why this is optional. To install this, download and execute the appropriate installer from the [10gen downloads page](http://www.mongodb.org/downloads)
 
