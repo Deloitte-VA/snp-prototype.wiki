@@ -5,14 +5,14 @@ Make sure your [requirements](Requirements-(for-OSX)) are installed.
 
 1. Open an OSX terminal window
 
-2. Run `boot2docker init`
+2. Run `docker-machine create --driver virtualbox default`
 
-    _This will create a lightweight Linux Virtual Machine image within VirtualBox.  If this has already been created, it will throw an error which can be ignored._ 
+    _This will create a lightweight Linux Virtual Machine image within VirtualBox.  You can adjust the driver to point to another virtual machine, such as VMWare Fusion, if you would like.  If this has already been created, it will throw an error which can be ignored._
 
-3. Run `boot2docker up`
+3. Run `docker-machine start default`
      _This will start the virtual machine within VirtualBox._
 
-4. Run `eval "$(boot2docker shellinit)"`
+4. Run `eval "$(docker-machine env default)"`
      _This will set the necessary environment variables._
 
 **Starting MongoDB**
