@@ -15,7 +15,7 @@ Make sure your [requirements](Requirements-(for-OSX)) are installed.
 4. Run `eval "$(docker-machine env default)"`
      _This will set the necessary environment variables._
 
-5. Map the directory `/data`, using VirtualBox, using the settings.
+5. Map the directory `/data` to data, using VirtualBox, using the settings.
 ![Map Drive](map-drive.png)
 
 5. Run `docker-machine ssh default`
