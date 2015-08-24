@@ -5,7 +5,7 @@ Make sure your [requirements](Requirements-(for-OSX)) are installed.
 
 1. Open an OSX terminal window
 
-2. Run `docker-machine create --driver virtualbox default --virtualbox-memory "1024"`
+2. Run `docker-machine create --driver virtualbox default --virtualbox-memory "6144"`
 
     _This will create a lightweight Linux Virtual Machine image within VirtualBox.  You can adjust the driver to point to another virtual machine, such as VMWare Fusion, if you would like.  If this has already been created, it will throw an error which can be ignored._
 
