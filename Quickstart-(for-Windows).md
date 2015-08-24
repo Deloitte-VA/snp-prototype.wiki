@@ -3,7 +3,7 @@ Make sure your [requirements](Requirements-(for-Windows)) are installed.
 **Running Docker Machine**
 
 1. Once the applications have been installed, open MSYS-Git, also known as Git Bash.
-2. In the **Git Bash**, run the command `docker-machine create --driver virtualbox default`.
+2. In the **Git Bash**, run the command `docker-machine create --driver virtualbox default --virtualbox-memory "6144"`.
 
     _This will create a lightweight Linux Virtual Machine image within VirtualBox.  If this has already been created, it will throw an error which can be ignored._ 
 3. In the **Git Bash**, run the command `docker-machine start default`
