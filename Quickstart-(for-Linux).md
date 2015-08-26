@@ -1,4 +1,4 @@
-Make sure your [requirements for RedHat](Requirements-(for-Redhat-Linux)) or [requirements for Debian](Requirements-(for-Debian-Linux)) are installed.
+Make sure your [requirements for RedHat](Requirements-for-Linux) are installed.
 
 **Starting up a Server Container as an Administrator**
 
