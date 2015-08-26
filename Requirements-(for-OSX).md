@@ -21,6 +21,8 @@ You will need the mongo shell client tools to connect to the MongoDB instance.  
 
 ### Install the Ochre Database with Newton's Cradle and Indexes
 
+To choose a version, you should use the one that is listed in the property solor.version in the [pom.xml](https://github.com/Deloitte-VA/snp-prototype/blob/snp-0.3/pom.xml).
+
 via curl
 
 ```
